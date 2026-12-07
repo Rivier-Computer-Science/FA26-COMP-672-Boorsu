@@ -41,5 +41,11 @@
     3,
     4
   ],
-  "bootstrap_iterations": 10000
+  "bootstrap_iterations": 10000,
+  "synthetic": {
+    "min_df": 1,
+    "l2": 0.0001,
+    "hidden": 16,
+    "epochs": 30
+  }
 }

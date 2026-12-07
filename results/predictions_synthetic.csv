@@ -1,0 +1,1153 @@
+id,text,label,distance,negated,unigram_lr,bigram_lr,unigram_mlp_seed0,unigram_mlp_seed1,unigram_mlp_seed2,unigram_mlp_seed3,unigram_mlp_seed4
+syn-test-0000,the speaker was good today,1,1,0,1,1,1,1,1,1,1
+syn-test-0001,the speaker was n't good today,0,1,1,1,0,0,0,0,0,0
+syn-test-0002,the speaker was good yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0003,the speaker was never good yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0004,the speaker was good this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0005,the speaker was not good this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0006,the speaker was reliable today,1,1,0,1,1,1,1,1,1,1
+syn-test-0007,the speaker was never reliable today,0,1,1,1,0,0,0,0,0,0
+syn-test-0008,the speaker was reliable yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0009,the speaker was never reliable yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0010,the speaker was reliable this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0011,the speaker was not reliable this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0012,the speaker was accurate today,1,1,0,1,1,1,1,1,1,1
+syn-test-0013,the speaker was n't accurate today,0,1,1,1,0,0,0,0,0,0
+syn-test-0014,the speaker was accurate yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0015,the speaker was not accurate yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0016,the speaker was accurate this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0017,the speaker was not accurate this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0018,the speaker was helpful today,1,1,0,1,1,1,1,1,1,1
+syn-test-0019,the speaker was not helpful today,0,1,1,1,0,0,0,0,0,0
+syn-test-0020,the speaker was helpful yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0021,the speaker was never helpful yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0022,the speaker was helpful this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0023,the speaker was not helpful this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0024,the speaker was safe today,1,1,0,1,1,1,1,1,1,1
+syn-test-0025,the speaker was n't safe today,0,1,1,1,0,0,0,0,0,0
+syn-test-0026,the speaker was safe yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0027,the speaker was not safe yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0028,the speaker was safe this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0029,the speaker was never safe this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0030,the speaker was clear today,1,1,0,1,1,1,1,1,1,1
+syn-test-0031,the speaker was never clear today,0,1,1,1,0,0,0,0,0,0
+syn-test-0032,the speaker was clear yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0033,the speaker was n't clear yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0034,the speaker was clear this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0035,the speaker was never clear this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0036,the speaker was bad today,0,1,0,0,0,0,0,0,0,0
+syn-test-0037,the speaker was never bad today,1,1,1,0,1,1,1,1,1,1
+syn-test-0038,the speaker was bad yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0039,the speaker was never bad yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0040,the speaker was bad this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0041,the speaker was never bad this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0042,the speaker was faulty today,0,1,0,0,0,0,0,0,0,0
+syn-test-0043,the speaker was not faulty today,1,1,1,0,1,1,1,1,1,1
+syn-test-0044,the speaker was faulty yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0045,the speaker was never faulty yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0046,the speaker was faulty this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0047,the speaker was n't faulty this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0048,the speaker was wrong today,0,1,0,0,0,0,0,0,0,0
+syn-test-0049,the speaker was never wrong today,1,1,1,0,1,1,1,1,1,1
+syn-test-0050,the speaker was wrong yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0051,the speaker was never wrong yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0052,the speaker was wrong this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0053,the speaker was never wrong this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0054,the speaker was useless today,0,1,0,0,0,0,0,0,0,0
+syn-test-0055,the speaker was n't useless today,1,1,1,0,1,1,1,1,1,1
+syn-test-0056,the speaker was useless yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0057,the speaker was never useless yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0058,the speaker was useless this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0059,the speaker was not useless this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0060,the speaker was risky today,0,1,0,0,0,0,0,0,0,0
+syn-test-0061,the speaker was not risky today,1,1,1,0,1,1,1,1,1,1
+syn-test-0062,the speaker was risky yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0063,the speaker was not risky yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0064,the speaker was risky this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0065,the speaker was n't risky this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0066,the speaker was confusing today,0,1,0,0,0,0,0,0,0,0
+syn-test-0067,the speaker was n't confusing today,1,1,1,0,1,1,1,1,1,1
+syn-test-0068,the speaker was confusing yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0069,the speaker was not confusing yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0070,the speaker was confusing this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0071,the speaker was n't confusing this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0072,the speaker was very good yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0073,the speaker was never very good yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0074,the speaker was very reliable today,1,2,0,1,1,1,1,1,1,1
+syn-test-0075,the speaker was n't very reliable today,0,2,1,1,0,0,0,0,0,0
+syn-test-0076,the speaker was very accurate today,1,2,0,1,1,1,1,1,1,1
+syn-test-0077,the speaker was never very accurate today,0,2,1,1,1,0,0,0,0,0
+syn-test-0078,the speaker was very helpful yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0079,the speaker was never very helpful yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0080,the speaker was very safe today,1,2,0,1,1,1,1,1,1,1
+syn-test-0081,the speaker was not very safe today,0,2,1,1,1,0,0,0,0,0
+syn-test-0082,the speaker was very clear today,1,2,0,1,1,1,1,1,1,1
+syn-test-0083,the speaker was not very clear today,0,2,1,1,1,0,0,0,0,0
+syn-test-0084,the speaker was very bad today,0,2,0,0,0,0,0,0,0,0
+syn-test-0085,the speaker was n't very bad today,1,2,1,0,0,1,1,1,1,1
+syn-test-0086,the speaker was very faulty yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0087,the speaker was n't very faulty yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0088,the speaker was very wrong yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0089,the speaker was not very wrong yesterday,1,2,1,0,1,1,1,1,1,1
+syn-test-0090,the speaker was very useless this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0091,the speaker was not very useless this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0092,the speaker was very risky yesterday,0,2,0,0,1,0,0,0,0,0
+syn-test-0093,the speaker was n't very risky yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0094,the speaker was very confusing yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0095,the speaker was n't very confusing yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0096,the speaker was really good yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0097,the speaker was not really good yesterday,0,2,1,1,0,0,0,0,0,0
+syn-test-0098,the speaker was really reliable this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0099,the speaker was not really reliable this week,0,2,1,1,0,0,0,0,0,0
+syn-test-0100,the speaker was really accurate yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0101,the speaker was never really accurate yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0102,the speaker was really helpful yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0103,the speaker was never really helpful yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0104,the speaker was really safe yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0105,the speaker was not really safe yesterday,0,2,1,1,0,0,0,0,0,0
+syn-test-0106,the speaker was really clear this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0107,the speaker was never really clear this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0108,the speaker was really bad today,0,2,0,0,1,0,0,0,0,0
+syn-test-0109,the speaker was not really bad today,1,2,1,0,0,1,1,1,1,1
+syn-test-0110,the speaker was really faulty yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0111,the speaker was never really faulty yesterday,1,2,1,0,1,1,1,1,1,1
+syn-test-0112,the speaker was really wrong this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0113,the speaker was not really wrong this week,1,2,1,0,0,1,1,1,1,1
+syn-test-0114,the speaker was really useless this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0115,the speaker was n't really useless this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0116,the speaker was really risky yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0117,the speaker was not really risky yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0118,the speaker was really confusing this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0119,the speaker was never really confusing this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0120,the speaker was especially good this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0121,the speaker was n't especially good this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0122,the speaker was especially reliable this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0123,the speaker was n't especially reliable this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0124,the speaker was especially accurate yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0125,the speaker was never especially accurate yesterday,0,2,1,1,0,0,0,0,0,0
+syn-test-0126,the speaker was especially helpful yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0127,the speaker was never especially helpful yesterday,0,2,1,1,0,0,0,0,0,0
+syn-test-0128,the speaker was especially safe today,1,2,0,1,1,1,1,1,1,1
+syn-test-0129,the speaker was n't especially safe today,0,2,1,1,1,0,0,0,0,0
+syn-test-0130,the speaker was especially clear yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0131,the speaker was n't especially clear yesterday,0,2,1,1,0,0,0,0,0,0
+syn-test-0132,the speaker was especially bad this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0133,the speaker was n't especially bad this week,1,2,1,0,0,1,1,1,1,1
+syn-test-0134,the speaker was especially faulty today,0,2,0,0,0,0,0,0,0,0
+syn-test-0135,the speaker was never especially faulty today,1,2,1,0,0,1,1,1,1,1
+syn-test-0136,the speaker was especially wrong this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0137,the speaker was not especially wrong this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0138,the speaker was especially useless today,0,2,0,0,0,0,0,0,0,0
+syn-test-0139,the speaker was not especially useless today,1,2,1,0,1,1,1,1,1,1
+syn-test-0140,the speaker was especially risky today,0,2,0,0,0,0,0,0,0,0
+syn-test-0141,the speaker was n't especially risky today,1,2,1,0,0,1,1,1,1,1
+syn-test-0142,the speaker was especially confusing today,0,2,0,0,0,0,0,0,0,0
+syn-test-0143,the speaker was not especially confusing today,1,2,1,0,1,1,1,1,1,1
+syn-test-0144,the speaker was in practice good yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0145,the speaker was not in practice good yesterday,0,3,1,1,0,0,0,0,0,0
+syn-test-0146,the speaker was in practice reliable today,1,3,0,1,0,1,1,1,1,1
+syn-test-0147,the speaker was never in practice reliable today,0,3,1,1,1,0,0,0,0,0
+syn-test-0148,the speaker was in practice accurate yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0149,the speaker was n't in practice accurate yesterday,0,3,1,1,1,0,0,0,0,0
+syn-test-0150,the speaker was in practice helpful yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0151,the speaker was never in practice helpful yesterday,0,3,1,1,1,0,0,0,0,0
+syn-test-0152,the speaker was in practice safe this week,1,3,0,1,0,1,1,1,1,1
+syn-test-0153,the speaker was not in practice safe this week,0,3,1,1,0,0,0,0,0,0
+syn-test-0154,the speaker was in practice clear today,1,3,0,1,1,1,1,1,1,1
+syn-test-0155,the speaker was not in practice clear today,0,3,1,1,0,0,0,0,0,0
+syn-test-0156,the speaker was in practice bad yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0157,the speaker was n't in practice bad yesterday,1,3,1,0,1,1,1,1,1,1
+syn-test-0158,the speaker was in practice faulty yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0159,the speaker was not in practice faulty yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-0160,the speaker was in practice wrong yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0161,the speaker was never in practice wrong yesterday,1,3,1,0,1,1,1,1,1,1
+syn-test-0162,the speaker was in practice useless today,0,3,0,0,0,0,0,0,0,0
+syn-test-0163,the speaker was n't in practice useless today,1,3,1,0,1,1,1,1,1,1
+syn-test-0164,the speaker was in practice risky this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0165,the speaker was never in practice risky this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0166,the speaker was in practice confusing today,0,3,0,0,0,0,0,0,0,0
+syn-test-0167,the speaker was never in practice confusing today,1,3,1,0,1,1,1,1,1,1
+syn-test-0168,the speaker was on balance good today,1,3,0,1,1,1,1,1,1,1
+syn-test-0169,the speaker was n't on balance good today,0,3,1,1,0,0,0,0,0,0
+syn-test-0170,the speaker was on balance reliable today,1,3,0,1,1,1,1,1,1,1
+syn-test-0171,the speaker was never on balance reliable today,0,3,1,1,1,0,0,0,0,0
+syn-test-0172,the speaker was on balance accurate yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0173,the speaker was not on balance accurate yesterday,0,3,1,1,0,0,0,0,0,0
+syn-test-0174,the speaker was on balance helpful today,1,3,0,1,1,1,1,1,1,1
+syn-test-0175,the speaker was never on balance helpful today,0,3,1,1,1,0,0,0,0,0
+syn-test-0176,the speaker was on balance safe today,1,3,0,1,1,1,1,1,1,1
+syn-test-0177,the speaker was not on balance safe today,0,3,1,1,0,0,0,0,0,0
+syn-test-0178,the speaker was on balance clear today,1,3,0,1,1,1,1,1,1,1
+syn-test-0179,the speaker was n't on balance clear today,0,3,1,1,0,0,0,0,0,0
+syn-test-0180,the speaker was on balance bad yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0181,the speaker was never on balance bad yesterday,1,3,1,0,1,1,1,1,1,1
+syn-test-0182,the speaker was on balance faulty yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0183,the speaker was not on balance faulty yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-0184,the speaker was on balance wrong today,0,3,0,0,0,0,0,0,0,0
+syn-test-0185,the speaker was not on balance wrong today,1,3,1,0,0,1,1,1,1,1
+syn-test-0186,the speaker was on balance useless today,0,3,0,0,0,0,0,0,0,0
+syn-test-0187,the speaker was never on balance useless today,1,3,1,0,1,1,1,1,1,1
+syn-test-0188,the speaker was on balance risky this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0189,the speaker was not on balance risky this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0190,the speaker was on balance confusing yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0191,the speaker was never on balance confusing yesterday,1,3,1,0,1,1,1,1,1,1
+syn-test-0192,the speaker was for us good this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0193,the speaker was n't for us good this week,0,3,1,1,0,0,0,0,0,0
+syn-test-0194,the speaker was for us reliable this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0195,the speaker was not for us reliable this week,0,3,1,1,1,0,0,0,0,0
+syn-test-0196,the speaker was for us accurate today,1,3,0,1,1,1,1,1,1,1
+syn-test-0197,the speaker was never for us accurate today,0,3,1,1,0,0,0,0,0,0
+syn-test-0198,the speaker was for us helpful today,1,3,0,1,1,1,1,1,1,1
+syn-test-0199,the speaker was not for us helpful today,0,3,1,1,1,0,0,0,0,0
+syn-test-0200,the speaker was for us safe this week,1,3,0,1,0,1,1,1,1,1
+syn-test-0201,the speaker was not for us safe this week,0,3,1,1,1,0,0,0,0,0
+syn-test-0202,the speaker was for us clear this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0203,the speaker was not for us clear this week,0,3,1,1,1,0,0,0,0,0
+syn-test-0204,the speaker was for us bad this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0205,the speaker was never for us bad this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0206,the speaker was for us faulty yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0207,the speaker was n't for us faulty yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-0208,the speaker was for us wrong yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0209,the speaker was never for us wrong yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-0210,the speaker was for us useless this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0211,the speaker was n't for us useless this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0212,the speaker was for us risky this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0213,the speaker was not for us risky this week,1,3,1,0,1,1,1,1,1,1
+syn-test-0214,the speaker was for us confusing yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0215,the speaker was n't for us confusing yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-0216,the speaker was in my opinion good today,1,4,0,1,1,1,1,1,1,1
+syn-test-0217,the speaker was not in my opinion good today,0,4,1,1,0,0,0,0,0,0
+syn-test-0218,the speaker was in my opinion reliable this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0219,the speaker was not in my opinion reliable this week,0,4,1,1,0,0,0,0,0,0
+syn-test-0220,the speaker was in my opinion accurate yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0221,the speaker was n't in my opinion accurate yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-0222,the speaker was in my opinion helpful yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0223,the speaker was never in my opinion helpful yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-0224,the speaker was in my opinion safe today,1,4,0,1,1,1,1,1,1,1
+syn-test-0225,the speaker was never in my opinion safe today,0,4,1,1,1,0,0,0,0,0
+syn-test-0226,the speaker was in my opinion clear yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0227,the speaker was not in my opinion clear yesterday,0,4,1,1,0,0,0,0,0,0
+syn-test-0228,the speaker was in my opinion bad today,0,4,0,0,0,0,0,0,0,0
+syn-test-0229,the speaker was n't in my opinion bad today,1,4,1,0,1,1,1,1,1,1
+syn-test-0230,the speaker was in my opinion faulty yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0231,the speaker was n't in my opinion faulty yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0232,the speaker was in my opinion wrong today,0,4,0,0,0,0,0,0,0,0
+syn-test-0233,the speaker was never in my opinion wrong today,1,4,1,0,1,1,1,1,1,1
+syn-test-0234,the speaker was in my opinion useless this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0235,the speaker was never in my opinion useless this week,1,4,1,0,1,1,1,1,1,1
+syn-test-0236,the speaker was in my opinion risky yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0237,the speaker was n't in my opinion risky yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0238,the speaker was in my opinion confusing yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0239,the speaker was never in my opinion confusing yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0240,the speaker was for most users good this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0241,the speaker was not for most users good this week,0,4,1,1,1,0,0,0,0,0
+syn-test-0242,the speaker was for most users reliable today,1,4,0,1,1,1,1,1,1,1
+syn-test-0243,the speaker was never for most users reliable today,0,4,1,1,0,0,0,0,0,0
+syn-test-0244,the speaker was for most users accurate this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0245,the speaker was not for most users accurate this week,0,4,1,1,1,0,0,0,0,0
+syn-test-0246,the speaker was for most users helpful this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0247,the speaker was never for most users helpful this week,0,4,1,1,0,0,0,0,0,0
+syn-test-0248,the speaker was for most users safe today,1,4,0,1,1,1,1,1,1,1
+syn-test-0249,the speaker was never for most users safe today,0,4,1,1,0,0,0,0,0,0
+syn-test-0250,the speaker was for most users clear yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0251,the speaker was never for most users clear yesterday,0,4,1,1,0,0,0,0,0,0
+syn-test-0252,the speaker was for most users bad yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0253,the speaker was n't for most users bad yesterday,1,4,1,0,0,1,1,1,1,1
+syn-test-0254,the speaker was for most users faulty this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0255,the speaker was not for most users faulty this week,1,4,1,0,1,1,1,1,1,1
+syn-test-0256,the speaker was for most users wrong this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0257,the speaker was n't for most users wrong this week,1,4,1,0,0,1,1,1,1,1
+syn-test-0258,the speaker was for most users useless today,0,4,0,0,1,0,0,0,0,0
+syn-test-0259,the speaker was never for most users useless today,1,4,1,0,0,1,1,1,1,1
+syn-test-0260,the speaker was for most users risky yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0261,the speaker was not for most users risky yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0262,the speaker was for most users confusing this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0263,the speaker was never for most users confusing this week,1,4,1,0,0,1,1,1,1,1
+syn-test-0264,the speaker was in the end good this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0265,the speaker was n't in the end good this week,0,4,1,1,1,0,0,0,0,0
+syn-test-0266,the speaker was in the end reliable this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0267,the speaker was n't in the end reliable this week,0,4,1,1,1,0,0,0,0,0
+syn-test-0268,the speaker was in the end accurate yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0269,the speaker was n't in the end accurate yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-0270,the speaker was in the end helpful yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0271,the speaker was not in the end helpful yesterday,0,4,1,1,0,0,0,0,0,0
+syn-test-0272,the speaker was in the end safe yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0273,the speaker was n't in the end safe yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-0274,the speaker was in the end clear yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0275,the speaker was never in the end clear yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-0276,the speaker was in the end bad this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0277,the speaker was not in the end bad this week,1,4,1,0,0,1,1,1,1,1
+syn-test-0278,the speaker was in the end faulty today,0,4,0,0,0,0,0,0,0,0
+syn-test-0279,the speaker was not in the end faulty today,1,4,1,0,0,1,1,1,1,1
+syn-test-0280,the speaker was in the end wrong today,0,4,0,0,0,0,0,0,0,0
+syn-test-0281,the speaker was never in the end wrong today,1,4,1,0,1,1,1,1,1,1
+syn-test-0282,the speaker was in the end useless this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0283,the speaker was n't in the end useless this week,1,4,1,0,1,1,1,1,1,1
+syn-test-0284,the speaker was in the end risky this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0285,the speaker was not in the end risky this week,1,4,1,0,0,1,1,1,1,1
+syn-test-0286,the speaker was in the end confusing yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0287,the speaker was never in the end confusing yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0288,the monitor was good today,1,1,0,1,1,1,1,1,1,1
+syn-test-0289,the monitor was never good today,0,1,1,1,0,0,0,0,0,0
+syn-test-0290,the monitor was good yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0291,the monitor was not good yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0292,the monitor was good this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0293,the monitor was never good this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0294,the monitor was reliable today,1,1,0,1,1,1,1,1,1,1
+syn-test-0295,the monitor was never reliable today,0,1,1,1,0,0,0,0,0,0
+syn-test-0296,the monitor was reliable yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0297,the monitor was never reliable yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0298,the monitor was reliable this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0299,the monitor was not reliable this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0300,the monitor was accurate today,1,1,0,1,1,1,1,1,1,1
+syn-test-0301,the monitor was n't accurate today,0,1,1,1,0,0,0,0,0,0
+syn-test-0302,the monitor was accurate yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0303,the monitor was not accurate yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0304,the monitor was accurate this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0305,the monitor was not accurate this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0306,the monitor was helpful today,1,1,0,1,1,1,1,1,1,1
+syn-test-0307,the monitor was not helpful today,0,1,1,1,0,0,0,0,0,0
+syn-test-0308,the monitor was helpful yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0309,the monitor was not helpful yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0310,the monitor was helpful this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0311,the monitor was never helpful this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0312,the monitor was safe today,1,1,0,1,1,1,1,1,1,1
+syn-test-0313,the monitor was not safe today,0,1,1,1,0,0,0,0,0,0
+syn-test-0314,the monitor was safe yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0315,the monitor was n't safe yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0316,the monitor was safe this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0317,the monitor was never safe this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0318,the monitor was clear today,1,1,0,1,1,1,1,1,1,1
+syn-test-0319,the monitor was not clear today,0,1,1,1,0,0,0,0,0,0
+syn-test-0320,the monitor was clear yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0321,the monitor was n't clear yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0322,the monitor was clear this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0323,the monitor was n't clear this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0324,the monitor was bad today,0,1,0,0,0,0,0,0,0,0
+syn-test-0325,the monitor was never bad today,1,1,1,0,1,1,1,1,1,1
+syn-test-0326,the monitor was bad yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0327,the monitor was never bad yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0328,the monitor was bad this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0329,the monitor was never bad this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0330,the monitor was faulty today,0,1,0,0,0,0,0,0,0,0
+syn-test-0331,the monitor was n't faulty today,1,1,1,0,1,1,1,1,1,1
+syn-test-0332,the monitor was faulty yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0333,the monitor was n't faulty yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0334,the monitor was faulty this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0335,the monitor was n't faulty this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0336,the monitor was wrong today,0,1,0,0,0,0,0,0,0,0
+syn-test-0337,the monitor was not wrong today,1,1,1,0,1,1,1,1,1,1
+syn-test-0338,the monitor was wrong yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0339,the monitor was n't wrong yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0340,the monitor was wrong this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0341,the monitor was never wrong this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0342,the monitor was useless today,0,1,0,0,0,0,0,0,0,0
+syn-test-0343,the monitor was not useless today,1,1,1,0,1,1,1,1,1,1
+syn-test-0344,the monitor was useless yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0345,the monitor was n't useless yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0346,the monitor was useless this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0347,the monitor was n't useless this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0348,the monitor was risky today,0,1,0,0,0,0,0,0,0,0
+syn-test-0349,the monitor was never risky today,1,1,1,0,1,1,1,1,1,1
+syn-test-0350,the monitor was risky yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0351,the monitor was never risky yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0352,the monitor was risky this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0353,the monitor was n't risky this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0354,the monitor was confusing today,0,1,0,0,0,0,0,0,0,0
+syn-test-0355,the monitor was n't confusing today,1,1,1,0,1,1,1,1,1,1
+syn-test-0356,the monitor was confusing yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0357,the monitor was not confusing yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0358,the monitor was confusing this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0359,the monitor was never confusing this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0360,the monitor was very good today,1,2,0,1,1,1,1,1,1,1
+syn-test-0361,the monitor was n't very good today,0,2,1,1,0,0,0,0,0,0
+syn-test-0362,the monitor was very reliable yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0363,the monitor was not very reliable yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0364,the monitor was very accurate this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0365,the monitor was n't very accurate this week,0,2,1,1,0,0,0,0,0,0
+syn-test-0366,the monitor was very helpful today,1,2,0,1,1,1,1,1,1,1
+syn-test-0367,the monitor was not very helpful today,0,2,1,1,1,0,0,0,0,0
+syn-test-0368,the monitor was very safe this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0369,the monitor was not very safe this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0370,the monitor was very clear this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0371,the monitor was n't very clear this week,0,2,1,1,0,0,0,0,0,0
+syn-test-0372,the monitor was very bad this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0373,the monitor was never very bad this week,1,2,1,0,0,1,1,1,1,1
+syn-test-0374,the monitor was very faulty yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0375,the monitor was n't very faulty yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0376,the monitor was very wrong yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0377,the monitor was not very wrong yesterday,1,2,1,0,1,1,1,1,1,1
+syn-test-0378,the monitor was very useless yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0379,the monitor was n't very useless yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0380,the monitor was very risky this week,0,2,0,0,1,0,0,0,0,0
+syn-test-0381,the monitor was n't very risky this week,1,2,1,0,0,1,1,1,1,1
+syn-test-0382,the monitor was very confusing yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0383,the monitor was never very confusing yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0384,the monitor was really good this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0385,the monitor was n't really good this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0386,the monitor was really reliable today,1,2,0,1,1,1,1,1,1,1
+syn-test-0387,the monitor was never really reliable today,0,2,1,1,1,0,0,0,0,0
+syn-test-0388,the monitor was really accurate this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0389,the monitor was n't really accurate this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0390,the monitor was really helpful yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0391,the monitor was never really helpful yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0392,the monitor was really safe today,1,2,0,1,1,1,1,1,1,1
+syn-test-0393,the monitor was never really safe today,0,2,1,1,1,0,0,0,0,0
+syn-test-0394,the monitor was really clear this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0395,the monitor was never really clear this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0396,the monitor was really bad this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0397,the monitor was n't really bad this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0398,the monitor was really faulty yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0399,the monitor was not really faulty yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0400,the monitor was really wrong this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0401,the monitor was never really wrong this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0402,the monitor was really useless this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0403,the monitor was not really useless this week,1,2,1,0,0,1,1,1,1,1
+syn-test-0404,the monitor was really risky yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0405,the monitor was not really risky yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0406,the monitor was really confusing yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0407,the monitor was n't really confusing yesterday,1,2,1,0,1,1,1,1,1,1
+syn-test-0408,the monitor was especially good yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0409,the monitor was never especially good yesterday,0,2,1,1,0,0,0,0,0,0
+syn-test-0410,the monitor was especially reliable this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0411,the monitor was not especially reliable this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0412,the monitor was especially accurate yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0413,the monitor was not especially accurate yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0414,the monitor was especially helpful yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0415,the monitor was n't especially helpful yesterday,0,2,1,1,0,0,0,0,0,0
+syn-test-0416,the monitor was especially safe this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0417,the monitor was not especially safe this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0418,the monitor was especially clear this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0419,the monitor was n't especially clear this week,0,2,1,1,0,0,0,0,0,0
+syn-test-0420,the monitor was especially bad yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0421,the monitor was never especially bad yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0422,the monitor was especially faulty yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0423,the monitor was not especially faulty yesterday,1,2,1,0,1,1,1,1,1,1
+syn-test-0424,the monitor was especially wrong today,0,2,0,0,0,0,0,0,0,0
+syn-test-0425,the monitor was never especially wrong today,1,2,1,0,0,1,1,1,1,1
+syn-test-0426,the monitor was especially useless this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0427,the monitor was not especially useless this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0428,the monitor was especially risky today,0,2,0,0,0,0,0,0,0,0
+syn-test-0429,the monitor was n't especially risky today,1,2,1,0,0,1,1,1,1,1
+syn-test-0430,the monitor was especially confusing today,0,2,0,0,0,0,0,0,0,0
+syn-test-0431,the monitor was n't especially confusing today,1,2,1,0,0,1,1,1,1,1
+syn-test-0432,the monitor was in practice good yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0433,the monitor was not in practice good yesterday,0,3,1,1,0,0,0,0,0,0
+syn-test-0434,the monitor was in practice reliable yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0435,the monitor was never in practice reliable yesterday,0,3,1,1,1,0,0,0,0,0
+syn-test-0436,the monitor was in practice accurate yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0437,the monitor was n't in practice accurate yesterday,0,3,1,1,1,0,0,0,0,0
+syn-test-0438,the monitor was in practice helpful this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0439,the monitor was n't in practice helpful this week,0,3,1,1,1,0,0,0,0,0
+syn-test-0440,the monitor was in practice safe today,1,3,0,1,1,1,1,1,1,1
+syn-test-0441,the monitor was never in practice safe today,0,3,1,1,1,0,0,0,0,0
+syn-test-0442,the monitor was in practice clear this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0443,the monitor was n't in practice clear this week,0,3,1,1,1,0,0,0,0,0
+syn-test-0444,the monitor was in practice bad this week,0,3,0,0,1,0,0,0,0,0
+syn-test-0445,the monitor was not in practice bad this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0446,the monitor was in practice faulty today,0,3,0,0,0,0,0,0,0,0
+syn-test-0447,the monitor was never in practice faulty today,1,3,1,0,1,1,1,1,1,1
+syn-test-0448,the monitor was in practice wrong today,0,3,0,0,0,0,0,0,0,0
+syn-test-0449,the monitor was not in practice wrong today,1,3,1,0,0,1,1,1,1,1
+syn-test-0450,the monitor was in practice useless this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0451,the monitor was not in practice useless this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0452,the monitor was in practice risky today,0,3,0,0,0,0,0,0,0,0
+syn-test-0453,the monitor was never in practice risky today,1,3,1,0,0,1,1,1,1,1
+syn-test-0454,the monitor was in practice confusing this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0455,the monitor was never in practice confusing this week,1,3,1,0,1,1,1,1,1,1
+syn-test-0456,the monitor was on balance good this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0457,the monitor was not on balance good this week,0,3,1,1,0,0,0,0,0,0
+syn-test-0458,the monitor was on balance reliable yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0459,the monitor was n't on balance reliable yesterday,0,3,1,1,0,0,0,0,0,0
+syn-test-0460,the monitor was on balance accurate this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0461,the monitor was never on balance accurate this week,0,3,1,1,1,0,0,0,0,0
+syn-test-0462,the monitor was on balance helpful this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0463,the monitor was not on balance helpful this week,0,3,1,1,0,0,0,0,0,0
+syn-test-0464,the monitor was on balance safe this week,1,3,0,1,0,1,1,1,1,1
+syn-test-0465,the monitor was never on balance safe this week,0,3,1,1,1,0,0,0,0,0
+syn-test-0466,the monitor was on balance clear today,1,3,0,1,1,1,1,1,1,1
+syn-test-0467,the monitor was never on balance clear today,0,3,1,1,1,0,0,0,0,0
+syn-test-0468,the monitor was on balance bad today,0,3,0,0,0,0,0,0,0,0
+syn-test-0469,the monitor was n't on balance bad today,1,3,1,0,0,1,1,1,1,1
+syn-test-0470,the monitor was on balance faulty today,0,3,0,0,0,0,0,0,0,0
+syn-test-0471,the monitor was n't on balance faulty today,1,3,1,0,0,1,1,1,1,1
+syn-test-0472,the monitor was on balance wrong this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0473,the monitor was not on balance wrong this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0474,the monitor was on balance useless yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0475,the monitor was never on balance useless yesterday,1,3,1,0,1,1,1,1,1,1
+syn-test-0476,the monitor was on balance risky this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0477,the monitor was never on balance risky this week,1,3,1,0,1,1,1,1,1,1
+syn-test-0478,the monitor was on balance confusing yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0479,the monitor was never on balance confusing yesterday,1,3,1,0,1,1,1,1,1,1
+syn-test-0480,the monitor was for us good today,1,3,0,1,1,1,1,1,1,1
+syn-test-0481,the monitor was not for us good today,0,3,1,1,1,0,0,0,0,0
+syn-test-0482,the monitor was for us reliable yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0483,the monitor was not for us reliable yesterday,0,3,1,1,1,0,0,0,0,0
+syn-test-0484,the monitor was for us accurate today,1,3,0,1,1,1,1,1,1,1
+syn-test-0485,the monitor was not for us accurate today,0,3,1,1,1,0,0,0,0,0
+syn-test-0486,the monitor was for us helpful this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0487,the monitor was not for us helpful this week,0,3,1,1,1,0,0,0,0,0
+syn-test-0488,the monitor was for us safe today,1,3,0,1,1,1,1,1,1,1
+syn-test-0489,the monitor was never for us safe today,0,3,1,1,0,0,0,0,0,0
+syn-test-0490,the monitor was for us clear this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0491,the monitor was n't for us clear this week,0,3,1,1,0,0,0,0,0,0
+syn-test-0492,the monitor was for us bad this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0493,the monitor was never for us bad this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0494,the monitor was for us faulty this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0495,the monitor was not for us faulty this week,1,3,1,0,1,1,1,1,1,1
+syn-test-0496,the monitor was for us wrong yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0497,the monitor was never for us wrong yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-0498,the monitor was for us useless this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0499,the monitor was never for us useless this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0500,the monitor was for us risky today,0,3,0,0,0,0,0,0,0,0
+syn-test-0501,the monitor was not for us risky today,1,3,1,0,1,1,1,1,1,1
+syn-test-0502,the monitor was for us confusing this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0503,the monitor was n't for us confusing this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0504,the monitor was in my opinion good this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0505,the monitor was not in my opinion good this week,0,4,1,1,0,0,0,0,0,0
+syn-test-0506,the monitor was in my opinion reliable this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0507,the monitor was never in my opinion reliable this week,0,4,1,1,1,0,0,0,0,0
+syn-test-0508,the monitor was in my opinion accurate this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0509,the monitor was not in my opinion accurate this week,0,4,1,1,0,0,0,0,0,0
+syn-test-0510,the monitor was in my opinion helpful this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0511,the monitor was n't in my opinion helpful this week,0,4,1,1,1,0,0,0,0,0
+syn-test-0512,the monitor was in my opinion safe yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0513,the monitor was n't in my opinion safe yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-0514,the monitor was in my opinion clear this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0515,the monitor was not in my opinion clear this week,0,4,1,1,0,0,0,0,0,0
+syn-test-0516,the monitor was in my opinion bad this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0517,the monitor was n't in my opinion bad this week,1,4,1,0,1,1,1,1,1,1
+syn-test-0518,the monitor was in my opinion faulty this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0519,the monitor was not in my opinion faulty this week,1,4,1,0,0,1,1,1,1,1
+syn-test-0520,the monitor was in my opinion wrong this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0521,the monitor was n't in my opinion wrong this week,1,4,1,0,1,1,1,1,1,1
+syn-test-0522,the monitor was in my opinion useless today,0,4,0,0,0,0,0,0,0,0
+syn-test-0523,the monitor was never in my opinion useless today,1,4,1,0,1,1,1,1,1,1
+syn-test-0524,the monitor was in my opinion risky this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0525,the monitor was n't in my opinion risky this week,1,4,1,0,1,1,1,1,1,1
+syn-test-0526,the monitor was in my opinion confusing yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0527,the monitor was n't in my opinion confusing yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0528,the monitor was for most users good yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0529,the monitor was never for most users good yesterday,0,4,1,1,0,0,0,0,0,0
+syn-test-0530,the monitor was for most users reliable this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0531,the monitor was never for most users reliable this week,0,4,1,1,0,0,0,0,0,0
+syn-test-0532,the monitor was for most users accurate today,1,4,0,1,1,1,1,1,1,1
+syn-test-0533,the monitor was never for most users accurate today,0,4,1,1,0,0,0,0,0,0
+syn-test-0534,the monitor was for most users helpful yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0535,the monitor was n't for most users helpful yesterday,0,4,1,1,0,0,0,0,0,0
+syn-test-0536,the monitor was for most users safe today,1,4,0,1,1,1,1,1,1,1
+syn-test-0537,the monitor was n't for most users safe today,0,4,1,1,0,0,0,0,0,0
+syn-test-0538,the monitor was for most users clear today,1,4,0,1,1,1,1,1,1,1
+syn-test-0539,the monitor was n't for most users clear today,0,4,1,1,0,0,0,0,0,0
+syn-test-0540,the monitor was for most users bad yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0541,the monitor was n't for most users bad yesterday,1,4,1,0,0,1,1,1,1,1
+syn-test-0542,the monitor was for most users faulty yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0543,the monitor was not for most users faulty yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0544,the monitor was for most users wrong this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0545,the monitor was not for most users wrong this week,1,4,1,0,1,1,1,1,1,1
+syn-test-0546,the monitor was for most users useless today,0,4,0,0,1,0,0,0,0,0
+syn-test-0547,the monitor was never for most users useless today,1,4,1,0,0,1,1,1,1,1
+syn-test-0548,the monitor was for most users risky today,0,4,0,0,0,0,0,0,0,0
+syn-test-0549,the monitor was never for most users risky today,1,4,1,0,0,1,1,1,1,1
+syn-test-0550,the monitor was for most users confusing today,0,4,0,0,0,0,0,0,0,0
+syn-test-0551,the monitor was never for most users confusing today,1,4,1,0,0,1,1,1,1,1
+syn-test-0552,the monitor was in the end good yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0553,the monitor was never in the end good yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-0554,the monitor was in the end reliable today,1,4,0,1,1,1,1,1,1,1
+syn-test-0555,the monitor was not in the end reliable today,0,4,1,1,0,0,0,0,0,0
+syn-test-0556,the monitor was in the end accurate yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0557,the monitor was not in the end accurate yesterday,0,4,1,1,0,0,0,0,0,0
+syn-test-0558,the monitor was in the end helpful today,1,4,0,1,1,1,1,1,1,1
+syn-test-0559,the monitor was never in the end helpful today,0,4,1,1,1,0,0,0,0,0
+syn-test-0560,the monitor was in the end safe yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0561,the monitor was never in the end safe yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-0562,the monitor was in the end clear today,1,4,0,1,1,1,1,1,1,1
+syn-test-0563,the monitor was not in the end clear today,0,4,1,1,0,0,0,0,0,0
+syn-test-0564,the monitor was in the end bad today,0,4,0,0,0,0,0,0,0,0
+syn-test-0565,the monitor was never in the end bad today,1,4,1,0,1,1,1,1,1,1
+syn-test-0566,the monitor was in the end faulty today,0,4,0,0,0,0,0,0,0,0
+syn-test-0567,the monitor was n't in the end faulty today,1,4,1,0,1,1,1,1,1,1
+syn-test-0568,the monitor was in the end wrong this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0569,the monitor was n't in the end wrong this week,1,4,1,0,1,1,1,1,1,1
+syn-test-0570,the monitor was in the end useless yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0571,the monitor was n't in the end useless yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0572,the monitor was in the end risky today,0,4,0,0,0,0,0,0,0,0
+syn-test-0573,the monitor was never in the end risky today,1,4,1,0,1,1,1,1,1,1
+syn-test-0574,the monitor was in the end confusing yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0575,the monitor was not in the end confusing yesterday,1,4,1,0,0,1,1,1,1,1
+syn-test-0576,the headset was good today,1,1,0,1,1,1,1,1,1,1
+syn-test-0577,the headset was n't good today,0,1,1,1,0,0,0,0,0,0
+syn-test-0578,the headset was good yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0579,the headset was never good yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0580,the headset was good this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0581,the headset was n't good this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0582,the headset was reliable today,1,1,0,1,1,1,1,1,1,1
+syn-test-0583,the headset was not reliable today,0,1,1,1,0,0,0,0,0,0
+syn-test-0584,the headset was reliable yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0585,the headset was not reliable yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0586,the headset was reliable this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0587,the headset was n't reliable this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0588,the headset was accurate today,1,1,0,1,1,1,1,1,1,1
+syn-test-0589,the headset was not accurate today,0,1,1,1,0,0,0,0,0,0
+syn-test-0590,the headset was accurate yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0591,the headset was not accurate yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0592,the headset was accurate this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0593,the headset was never accurate this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0594,the headset was helpful today,1,1,0,1,1,1,1,1,1,1
+syn-test-0595,the headset was not helpful today,0,1,1,1,0,0,0,0,0,0
+syn-test-0596,the headset was helpful yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0597,the headset was never helpful yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0598,the headset was helpful this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0599,the headset was n't helpful this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0600,the headset was safe today,1,1,0,1,1,1,1,1,1,1
+syn-test-0601,the headset was n't safe today,0,1,1,1,0,0,0,0,0,0
+syn-test-0602,the headset was safe yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0603,the headset was n't safe yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0604,the headset was safe this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0605,the headset was never safe this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0606,the headset was clear today,1,1,0,1,1,1,1,1,1,1
+syn-test-0607,the headset was n't clear today,0,1,1,1,0,0,0,0,0,0
+syn-test-0608,the headset was clear yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0609,the headset was never clear yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0610,the headset was clear this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0611,the headset was n't clear this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0612,the headset was bad today,0,1,0,0,0,0,0,0,0,0
+syn-test-0613,the headset was n't bad today,1,1,1,0,1,1,1,1,1,1
+syn-test-0614,the headset was bad yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0615,the headset was never bad yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0616,the headset was bad this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0617,the headset was not bad this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0618,the headset was faulty today,0,1,0,0,0,0,0,0,0,0
+syn-test-0619,the headset was never faulty today,1,1,1,0,1,1,1,1,1,1
+syn-test-0620,the headset was faulty yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0621,the headset was never faulty yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0622,the headset was faulty this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0623,the headset was n't faulty this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0624,the headset was wrong today,0,1,0,0,0,0,0,0,0,0
+syn-test-0625,the headset was n't wrong today,1,1,1,0,1,1,1,1,1,1
+syn-test-0626,the headset was wrong yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0627,the headset was n't wrong yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0628,the headset was wrong this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0629,the headset was not wrong this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0630,the headset was useless today,0,1,0,0,0,0,0,0,0,0
+syn-test-0631,the headset was never useless today,1,1,1,0,1,1,1,1,1,1
+syn-test-0632,the headset was useless yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0633,the headset was never useless yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0634,the headset was useless this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0635,the headset was not useless this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0636,the headset was risky today,0,1,0,0,0,0,0,0,0,0
+syn-test-0637,the headset was not risky today,1,1,1,0,1,1,1,1,1,1
+syn-test-0638,the headset was risky yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0639,the headset was not risky yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0640,the headset was risky this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0641,the headset was n't risky this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0642,the headset was confusing today,0,1,0,0,0,0,0,0,0,0
+syn-test-0643,the headset was never confusing today,1,1,1,0,1,1,1,1,1,1
+syn-test-0644,the headset was confusing yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0645,the headset was not confusing yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0646,the headset was confusing this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0647,the headset was never confusing this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0648,the headset was very good this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0649,the headset was n't very good this week,0,2,1,1,0,0,0,0,0,0
+syn-test-0650,the headset was very reliable today,1,2,0,1,1,1,1,1,1,1
+syn-test-0651,the headset was not very reliable today,0,2,1,1,1,0,0,0,0,0
+syn-test-0652,the headset was very accurate yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0653,the headset was never very accurate yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0654,the headset was very helpful yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0655,the headset was never very helpful yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0656,the headset was very safe today,1,2,0,1,1,1,1,1,1,1
+syn-test-0657,the headset was never very safe today,0,2,1,1,1,0,0,0,0,0
+syn-test-0658,the headset was very clear yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0659,the headset was never very clear yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0660,the headset was very bad today,0,2,0,0,0,0,0,0,0,0
+syn-test-0661,the headset was n't very bad today,1,2,1,0,0,1,1,1,1,1
+syn-test-0662,the headset was very faulty this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0663,the headset was n't very faulty this week,1,2,1,0,0,1,1,1,1,1
+syn-test-0664,the headset was very wrong today,0,2,0,0,0,0,0,0,0,0
+syn-test-0665,the headset was n't very wrong today,1,2,1,0,0,1,1,1,1,1
+syn-test-0666,the headset was very useless this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0667,the headset was never very useless this week,1,2,1,0,0,1,1,1,1,1
+syn-test-0668,the headset was very risky this week,0,2,0,0,1,0,0,0,0,0
+syn-test-0669,the headset was not very risky this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0670,the headset was very confusing this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0671,the headset was n't very confusing this week,1,2,1,0,0,1,1,1,1,1
+syn-test-0672,the headset was really good yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0673,the headset was n't really good yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0674,the headset was really reliable today,1,2,0,1,1,1,1,1,1,1
+syn-test-0675,the headset was n't really reliable today,0,2,1,1,1,0,0,0,0,0
+syn-test-0676,the headset was really accurate yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0677,the headset was not really accurate yesterday,0,2,1,1,0,0,0,0,0,0
+syn-test-0678,the headset was really helpful this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0679,the headset was not really helpful this week,0,2,1,1,0,0,0,0,0,0
+syn-test-0680,the headset was really safe today,1,2,0,1,1,1,1,1,1,1
+syn-test-0681,the headset was not really safe today,0,2,1,1,0,0,0,0,0,0
+syn-test-0682,the headset was really clear yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0683,the headset was n't really clear yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0684,the headset was really bad yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0685,the headset was never really bad yesterday,1,2,1,0,1,1,1,1,1,1
+syn-test-0686,the headset was really faulty yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0687,the headset was never really faulty yesterday,1,2,1,0,1,1,1,1,1,1
+syn-test-0688,the headset was really wrong yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0689,the headset was not really wrong yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0690,the headset was really useless today,0,2,0,0,0,0,0,0,0,0
+syn-test-0691,the headset was not really useless today,1,2,1,0,0,1,1,1,1,1
+syn-test-0692,the headset was really risky yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0693,the headset was n't really risky yesterday,1,2,1,0,1,1,1,1,1,1
+syn-test-0694,the headset was really confusing this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0695,the headset was never really confusing this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0696,the headset was especially good yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0697,the headset was never especially good yesterday,0,2,1,1,0,0,0,0,0,0
+syn-test-0698,the headset was especially reliable this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0699,the headset was never especially reliable this week,0,2,1,1,0,0,0,0,0,0
+syn-test-0700,the headset was especially accurate today,1,2,0,1,1,1,1,1,1,1
+syn-test-0701,the headset was not especially accurate today,0,2,1,1,1,0,0,0,0,0
+syn-test-0702,the headset was especially helpful this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0703,the headset was not especially helpful this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0704,the headset was especially safe yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0705,the headset was never especially safe yesterday,0,2,1,1,0,0,0,0,0,0
+syn-test-0706,the headset was especially clear this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0707,the headset was n't especially clear this week,0,2,1,1,0,0,0,0,0,0
+syn-test-0708,the headset was especially bad today,0,2,0,0,0,0,0,0,0,0
+syn-test-0709,the headset was not especially bad today,1,2,1,0,1,1,1,1,1,1
+syn-test-0710,the headset was especially faulty this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0711,the headset was not especially faulty this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0712,the headset was especially wrong today,0,2,0,0,0,0,0,0,0,0
+syn-test-0713,the headset was never especially wrong today,1,2,1,0,0,1,1,1,1,1
+syn-test-0714,the headset was especially useless today,0,2,0,0,0,0,0,0,0,0
+syn-test-0715,the headset was not especially useless today,1,2,1,0,1,1,1,1,1,1
+syn-test-0716,the headset was especially risky this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0717,the headset was not especially risky this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0718,the headset was especially confusing yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0719,the headset was n't especially confusing yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0720,the headset was in practice good yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0721,the headset was not in practice good yesterday,0,3,1,1,0,0,0,0,0,0
+syn-test-0722,the headset was in practice reliable this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0723,the headset was n't in practice reliable this week,0,3,1,1,1,0,0,0,0,0
+syn-test-0724,the headset was in practice accurate this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0725,the headset was never in practice accurate this week,0,3,1,1,1,0,0,0,0,0
+syn-test-0726,the headset was in practice helpful this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0727,the headset was not in practice helpful this week,0,3,1,1,0,0,0,0,0,0
+syn-test-0728,the headset was in practice safe yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0729,the headset was n't in practice safe yesterday,0,3,1,1,1,0,0,0,0,0
+syn-test-0730,the headset was in practice clear today,1,3,0,1,1,1,1,1,1,1
+syn-test-0731,the headset was n't in practice clear today,0,3,1,1,1,0,0,0,0,0
+syn-test-0732,the headset was in practice bad today,0,3,0,0,1,0,0,0,0,0
+syn-test-0733,the headset was not in practice bad today,1,3,1,0,0,1,1,1,1,1
+syn-test-0734,the headset was in practice faulty today,0,3,0,0,0,0,0,0,0,0
+syn-test-0735,the headset was never in practice faulty today,1,3,1,0,1,1,1,1,1,1
+syn-test-0736,the headset was in practice wrong yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0737,the headset was not in practice wrong yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-0738,the headset was in practice useless today,0,3,0,0,0,0,0,0,0,0
+syn-test-0739,the headset was never in practice useless today,1,3,1,0,1,1,1,1,1,1
+syn-test-0740,the headset was in practice risky today,0,3,0,0,0,0,0,0,0,0
+syn-test-0741,the headset was never in practice risky today,1,3,1,0,0,1,1,1,1,1
+syn-test-0742,the headset was in practice confusing yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0743,the headset was n't in practice confusing yesterday,1,3,1,0,1,1,1,1,1,1
+syn-test-0744,the headset was on balance good yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0745,the headset was n't on balance good yesterday,0,3,1,1,0,0,0,0,0,0
+syn-test-0746,the headset was on balance reliable today,1,3,0,1,1,1,1,1,1,1
+syn-test-0747,the headset was never on balance reliable today,0,3,1,1,1,0,0,0,0,0
+syn-test-0748,the headset was on balance accurate yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0749,the headset was never on balance accurate yesterday,0,3,1,1,1,0,0,0,0,0
+syn-test-0750,the headset was on balance helpful yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0751,the headset was never on balance helpful yesterday,0,3,1,1,1,0,0,0,0,0
+syn-test-0752,the headset was on balance safe today,1,3,0,1,1,1,1,1,1,1
+syn-test-0753,the headset was not on balance safe today,0,3,1,1,0,0,0,0,0,0
+syn-test-0754,the headset was on balance clear yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0755,the headset was not on balance clear yesterday,0,3,1,1,0,0,0,0,0,0
+syn-test-0756,the headset was on balance bad today,0,3,0,0,0,0,0,0,0,0
+syn-test-0757,the headset was n't on balance bad today,1,3,1,0,0,1,1,1,1,1
+syn-test-0758,the headset was on balance faulty this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0759,the headset was never on balance faulty this week,1,3,1,0,1,1,1,1,1,1
+syn-test-0760,the headset was on balance wrong yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0761,the headset was n't on balance wrong yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-0762,the headset was on balance useless yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0763,the headset was n't on balance useless yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-0764,the headset was on balance risky this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0765,the headset was not on balance risky this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0766,the headset was on balance confusing today,0,3,0,0,0,0,0,0,0,0
+syn-test-0767,the headset was never on balance confusing today,1,3,1,0,1,1,1,1,1,1
+syn-test-0768,the headset was for us good this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0769,the headset was never for us good this week,0,3,1,1,0,0,0,0,0,0
+syn-test-0770,the headset was for us reliable today,1,3,0,1,1,1,1,1,1,1
+syn-test-0771,the headset was not for us reliable today,0,3,1,1,1,0,0,0,0,0
+syn-test-0772,the headset was for us accurate this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0773,the headset was never for us accurate this week,0,3,1,1,0,0,0,0,0,0
+syn-test-0774,the headset was for us helpful this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0775,the headset was never for us helpful this week,0,3,1,1,0,0,0,0,0,0
+syn-test-0776,the headset was for us safe yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-0777,the headset was n't for us safe yesterday,0,3,1,1,0,0,0,0,0,0
+syn-test-0778,the headset was for us clear this week,1,3,0,1,1,1,1,1,1,1
+syn-test-0779,the headset was not for us clear this week,0,3,1,1,1,0,0,0,0,0
+syn-test-0780,the headset was for us bad this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0781,the headset was n't for us bad this week,1,3,1,0,0,1,1,1,1,1
+syn-test-0782,the headset was for us faulty today,0,3,0,0,0,0,0,0,0,0
+syn-test-0783,the headset was n't for us faulty today,1,3,1,0,0,1,1,1,1,1
+syn-test-0784,the headset was for us wrong this week,0,3,0,0,0,0,0,0,0,0
+syn-test-0785,the headset was not for us wrong this week,1,3,1,0,1,1,1,1,1,1
+syn-test-0786,the headset was for us useless today,0,3,0,0,0,0,0,0,0,0
+syn-test-0787,the headset was never for us useless today,1,3,1,0,0,1,1,1,1,1
+syn-test-0788,the headset was for us risky today,0,3,0,0,0,0,0,0,0,0
+syn-test-0789,the headset was n't for us risky today,1,3,1,0,0,1,1,1,1,1
+syn-test-0790,the headset was for us confusing yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-0791,the headset was never for us confusing yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-0792,the headset was in my opinion good yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0793,the headset was not in my opinion good yesterday,0,4,1,1,0,0,0,0,0,0
+syn-test-0794,the headset was in my opinion reliable yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0795,the headset was never in my opinion reliable yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-0796,the headset was in my opinion accurate yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0797,the headset was never in my opinion accurate yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-0798,the headset was in my opinion helpful this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0799,the headset was n't in my opinion helpful this week,0,4,1,1,1,0,0,0,0,0
+syn-test-0800,the headset was in my opinion safe this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0801,the headset was n't in my opinion safe this week,0,4,1,1,1,0,0,0,0,0
+syn-test-0802,the headset was in my opinion clear today,1,4,0,1,1,1,1,1,1,1
+syn-test-0803,the headset was n't in my opinion clear today,0,4,1,1,1,0,0,0,0,0
+syn-test-0804,the headset was in my opinion bad today,0,4,0,0,0,0,0,0,0,0
+syn-test-0805,the headset was n't in my opinion bad today,1,4,1,0,1,1,1,1,1,1
+syn-test-0806,the headset was in my opinion faulty this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0807,the headset was not in my opinion faulty this week,1,4,1,0,0,1,1,1,1,1
+syn-test-0808,the headset was in my opinion wrong this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0809,the headset was not in my opinion wrong this week,1,4,1,0,0,1,1,1,1,1
+syn-test-0810,the headset was in my opinion useless yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0811,the headset was n't in my opinion useless yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0812,the headset was in my opinion risky today,0,4,0,0,0,0,0,0,0,0
+syn-test-0813,the headset was n't in my opinion risky today,1,4,1,0,1,1,1,1,1,1
+syn-test-0814,the headset was in my opinion confusing this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0815,the headset was never in my opinion confusing this week,1,4,1,0,1,1,1,1,1,1
+syn-test-0816,the headset was for most users good today,1,4,0,1,1,1,1,1,1,1
+syn-test-0817,the headset was not for most users good today,0,4,1,1,1,0,0,0,0,0
+syn-test-0818,the headset was for most users reliable today,1,4,0,1,1,1,1,1,1,1
+syn-test-0819,the headset was never for most users reliable today,0,4,1,1,0,0,0,0,0,0
+syn-test-0820,the headset was for most users accurate today,1,4,0,1,1,1,1,1,1,1
+syn-test-0821,the headset was never for most users accurate today,0,4,1,1,0,0,0,0,0,0
+syn-test-0822,the headset was for most users helpful this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0823,the headset was never for most users helpful this week,0,4,1,1,0,0,0,0,0,0
+syn-test-0824,the headset was for most users safe today,1,4,0,1,1,1,1,1,1,1
+syn-test-0825,the headset was n't for most users safe today,0,4,1,1,0,0,0,0,0,0
+syn-test-0826,the headset was for most users clear today,1,4,0,1,1,1,1,1,1,1
+syn-test-0827,the headset was not for most users clear today,0,4,1,1,1,0,0,0,0,0
+syn-test-0828,the headset was for most users bad today,0,4,0,0,1,0,0,0,0,0
+syn-test-0829,the headset was not for most users bad today,1,4,1,0,1,1,1,1,1,1
+syn-test-0830,the headset was for most users faulty yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0831,the headset was not for most users faulty yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0832,the headset was for most users wrong yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0833,the headset was n't for most users wrong yesterday,1,4,1,0,0,1,1,1,1,1
+syn-test-0834,the headset was for most users useless yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0835,the headset was never for most users useless yesterday,1,4,1,0,0,1,1,1,1,1
+syn-test-0836,the headset was for most users risky this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0837,the headset was n't for most users risky this week,1,4,1,0,0,1,1,1,1,1
+syn-test-0838,the headset was for most users confusing this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0839,the headset was never for most users confusing this week,1,4,1,0,0,1,1,1,1,1
+syn-test-0840,the headset was in the end good yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0841,the headset was n't in the end good yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-0842,the headset was in the end reliable this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0843,the headset was n't in the end reliable this week,0,4,1,1,1,0,0,0,0,0
+syn-test-0844,the headset was in the end accurate this week,1,4,0,1,1,1,1,1,1,1
+syn-test-0845,the headset was n't in the end accurate this week,0,4,1,1,1,0,0,0,0,0
+syn-test-0846,the headset was in the end helpful today,1,4,0,1,1,1,1,1,1,1
+syn-test-0847,the headset was never in the end helpful today,0,4,1,1,1,0,0,0,0,0
+syn-test-0848,the headset was in the end safe yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-0849,the headset was not in the end safe yesterday,0,4,1,1,0,0,0,0,0,0
+syn-test-0850,the headset was in the end clear today,1,4,0,1,1,1,1,1,1,1
+syn-test-0851,the headset was never in the end clear today,0,4,1,1,1,0,0,0,0,0
+syn-test-0852,the headset was in the end bad yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0853,the headset was not in the end bad yesterday,1,4,1,0,0,1,1,1,1,1
+syn-test-0854,the headset was in the end faulty this week,0,4,0,0,0,0,0,0,0,0
+syn-test-0855,the headset was never in the end faulty this week,1,4,1,0,1,1,1,1,1,1
+syn-test-0856,the headset was in the end wrong yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0857,the headset was never in the end wrong yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0858,the headset was in the end useless today,0,4,0,0,0,0,0,0,0,0
+syn-test-0859,the headset was not in the end useless today,1,4,1,0,0,1,1,1,1,1
+syn-test-0860,the headset was in the end risky today,0,4,0,0,0,0,0,0,0,0
+syn-test-0861,the headset was never in the end risky today,1,4,1,0,1,1,1,1,1,1
+syn-test-0862,the headset was in the end confusing yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-0863,the headset was never in the end confusing yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-0864,the laptop was good today,1,1,0,1,1,1,1,1,1,1
+syn-test-0865,the laptop was n't good today,0,1,1,1,0,0,0,0,0,0
+syn-test-0866,the laptop was good yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0867,the laptop was never good yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0868,the laptop was good this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0869,the laptop was not good this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0870,the laptop was reliable today,1,1,0,1,1,1,1,1,1,1
+syn-test-0871,the laptop was not reliable today,0,1,1,1,0,0,0,0,0,0
+syn-test-0872,the laptop was reliable yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0873,the laptop was n't reliable yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0874,the laptop was reliable this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0875,the laptop was not reliable this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0876,the laptop was accurate today,1,1,0,1,1,1,1,1,1,1
+syn-test-0877,the laptop was n't accurate today,0,1,1,1,0,0,0,0,0,0
+syn-test-0878,the laptop was accurate yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0879,the laptop was never accurate yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0880,the laptop was accurate this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0881,the laptop was never accurate this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0882,the laptop was helpful today,1,1,0,1,1,1,1,1,1,1
+syn-test-0883,the laptop was not helpful today,0,1,1,1,0,0,0,0,0,0
+syn-test-0884,the laptop was helpful yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0885,the laptop was n't helpful yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0886,the laptop was helpful this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0887,the laptop was n't helpful this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0888,the laptop was safe today,1,1,0,1,1,1,1,1,1,1
+syn-test-0889,the laptop was never safe today,0,1,1,1,0,0,0,0,0,0
+syn-test-0890,the laptop was safe yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0891,the laptop was n't safe yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0892,the laptop was safe this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0893,the laptop was never safe this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0894,the laptop was clear today,1,1,0,1,1,1,1,1,1,1
+syn-test-0895,the laptop was never clear today,0,1,1,1,0,0,0,0,0,0
+syn-test-0896,the laptop was clear yesterday,1,1,0,1,1,1,1,1,1,1
+syn-test-0897,the laptop was n't clear yesterday,0,1,1,1,0,0,0,0,0,0
+syn-test-0898,the laptop was clear this week,1,1,0,1,1,1,1,1,1,1
+syn-test-0899,the laptop was never clear this week,0,1,1,1,0,0,0,0,0,0
+syn-test-0900,the laptop was bad today,0,1,0,0,0,0,0,0,0,0
+syn-test-0901,the laptop was never bad today,1,1,1,0,1,1,1,1,1,1
+syn-test-0902,the laptop was bad yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0903,the laptop was n't bad yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0904,the laptop was bad this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0905,the laptop was never bad this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0906,the laptop was faulty today,0,1,0,0,0,0,0,0,0,0
+syn-test-0907,the laptop was never faulty today,1,1,1,0,1,1,1,1,1,1
+syn-test-0908,the laptop was faulty yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0909,the laptop was n't faulty yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0910,the laptop was faulty this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0911,the laptop was not faulty this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0912,the laptop was wrong today,0,1,0,0,0,0,0,0,0,0
+syn-test-0913,the laptop was not wrong today,1,1,1,0,1,1,1,1,1,1
+syn-test-0914,the laptop was wrong yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0915,the laptop was n't wrong yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0916,the laptop was wrong this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0917,the laptop was n't wrong this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0918,the laptop was useless today,0,1,0,0,0,0,0,0,0,0
+syn-test-0919,the laptop was not useless today,1,1,1,0,1,1,1,1,1,1
+syn-test-0920,the laptop was useless yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0921,the laptop was never useless yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0922,the laptop was useless this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0923,the laptop was never useless this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0924,the laptop was risky today,0,1,0,0,0,0,0,0,0,0
+syn-test-0925,the laptop was n't risky today,1,1,1,0,1,1,1,1,1,1
+syn-test-0926,the laptop was risky yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0927,the laptop was not risky yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0928,the laptop was risky this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0929,the laptop was never risky this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0930,the laptop was confusing today,0,1,0,0,0,0,0,0,0,0
+syn-test-0931,the laptop was n't confusing today,1,1,1,0,1,1,1,1,1,1
+syn-test-0932,the laptop was confusing yesterday,0,1,0,0,0,0,0,0,0,0
+syn-test-0933,the laptop was never confusing yesterday,1,1,1,0,1,1,1,1,1,1
+syn-test-0934,the laptop was confusing this week,0,1,0,0,0,0,0,0,0,0
+syn-test-0935,the laptop was not confusing this week,1,1,1,0,1,1,1,1,1,1
+syn-test-0936,the laptop was very good this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0937,the laptop was n't very good this week,0,2,1,1,0,0,0,0,0,0
+syn-test-0938,the laptop was very reliable yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0939,the laptop was never very reliable yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0940,the laptop was very accurate this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0941,the laptop was never very accurate this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0942,the laptop was very helpful yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0943,the laptop was not very helpful yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0944,the laptop was very safe yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0945,the laptop was never very safe yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0946,the laptop was very clear today,1,2,0,1,1,1,1,1,1,1
+syn-test-0947,the laptop was never very clear today,0,2,1,1,1,0,0,0,0,0
+syn-test-0948,the laptop was very bad this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0949,the laptop was never very bad this week,1,2,1,0,0,1,1,1,1,1
+syn-test-0950,the laptop was very faulty this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0951,the laptop was not very faulty this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0952,the laptop was very wrong this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0953,the laptop was never very wrong this week,1,2,1,0,1,1,1,1,1,1
+syn-test-0954,the laptop was very useless yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0955,the laptop was n't very useless yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0956,the laptop was very risky today,0,2,0,0,1,0,0,0,0,0
+syn-test-0957,the laptop was not very risky today,1,2,1,0,1,1,1,1,1,1
+syn-test-0958,the laptop was very confusing today,0,2,0,0,0,0,0,0,0,0
+syn-test-0959,the laptop was never very confusing today,1,2,1,0,0,1,1,1,1,1
+syn-test-0960,the laptop was really good this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0961,the laptop was not really good this week,0,2,1,1,0,0,0,0,0,0
+syn-test-0962,the laptop was really reliable today,1,2,0,1,1,1,1,1,1,1
+syn-test-0963,the laptop was n't really reliable today,0,2,1,1,1,0,0,0,0,0
+syn-test-0964,the laptop was really accurate today,1,2,0,1,1,1,1,1,1,1
+syn-test-0965,the laptop was not really accurate today,0,2,1,1,0,0,0,0,0,0
+syn-test-0966,the laptop was really helpful today,1,2,0,1,1,1,1,1,1,1
+syn-test-0967,the laptop was not really helpful today,0,2,1,1,0,0,0,0,0,0
+syn-test-0968,the laptop was really safe yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0969,the laptop was n't really safe yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0970,the laptop was really clear today,1,2,0,1,1,1,1,1,1,1
+syn-test-0971,the laptop was not really clear today,0,2,1,1,0,0,0,0,0,0
+syn-test-0972,the laptop was really bad yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0973,the laptop was never really bad yesterday,1,2,1,0,1,1,1,1,1,1
+syn-test-0974,the laptop was really faulty yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0975,the laptop was never really faulty yesterday,1,2,1,0,1,1,1,1,1,1
+syn-test-0976,the laptop was really wrong yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0977,the laptop was n't really wrong yesterday,1,2,1,0,1,1,1,1,1,1
+syn-test-0978,the laptop was really useless yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0979,the laptop was not really useless yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-0980,the laptop was really risky this week,0,2,0,0,0,0,0,0,0,0
+syn-test-0981,the laptop was not really risky this week,1,2,1,0,0,1,1,1,1,1
+syn-test-0982,the laptop was really confusing today,0,2,0,0,0,0,0,0,0,0
+syn-test-0983,the laptop was not really confusing today,1,2,1,0,0,1,1,1,1,1
+syn-test-0984,the laptop was especially good today,1,2,0,1,1,1,1,1,1,1
+syn-test-0985,the laptop was never especially good today,0,2,1,1,0,0,0,0,0,0
+syn-test-0986,the laptop was especially reliable today,1,2,0,1,1,1,1,1,1,1
+syn-test-0987,the laptop was not especially reliable today,0,2,1,1,1,0,0,0,0,0
+syn-test-0988,the laptop was especially accurate this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0989,the laptop was not especially accurate this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0990,the laptop was especially helpful yesterday,1,2,0,1,1,1,1,1,1,1
+syn-test-0991,the laptop was not especially helpful yesterday,0,2,1,1,1,0,0,0,0,0
+syn-test-0992,the laptop was especially safe today,1,2,0,1,1,1,1,1,1,1
+syn-test-0993,the laptop was n't especially safe today,0,2,1,1,1,0,0,0,0,0
+syn-test-0994,the laptop was especially clear this week,1,2,0,1,1,1,1,1,1,1
+syn-test-0995,the laptop was not especially clear this week,0,2,1,1,1,0,0,0,0,0
+syn-test-0996,the laptop was especially bad today,0,2,0,0,0,0,0,0,0,0
+syn-test-0997,the laptop was never especially bad today,1,2,1,0,0,1,1,1,1,1
+syn-test-0998,the laptop was especially faulty yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-0999,the laptop was n't especially faulty yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-1000,the laptop was especially wrong this week,0,2,0,0,0,0,0,0,0,0
+syn-test-1001,the laptop was n't especially wrong this week,1,2,1,0,0,1,1,1,1,1
+syn-test-1002,the laptop was especially useless yesterday,0,2,0,0,0,0,0,0,0,0
+syn-test-1003,the laptop was never especially useless yesterday,1,2,1,0,0,1,1,1,1,1
+syn-test-1004,the laptop was especially risky today,0,2,0,0,0,0,0,0,0,0
+syn-test-1005,the laptop was n't especially risky today,1,2,1,0,0,1,1,1,1,1
+syn-test-1006,the laptop was especially confusing this week,0,2,0,0,0,0,0,0,0,0
+syn-test-1007,the laptop was not especially confusing this week,1,2,1,0,1,1,1,1,1,1
+syn-test-1008,the laptop was in practice good this week,1,3,0,1,1,1,1,1,1,1
+syn-test-1009,the laptop was never in practice good this week,0,3,1,1,1,0,0,0,0,0
+syn-test-1010,the laptop was in practice reliable this week,1,3,0,1,1,1,1,1,1,1
+syn-test-1011,the laptop was n't in practice reliable this week,0,3,1,1,1,0,0,0,0,0
+syn-test-1012,the laptop was in practice accurate this week,1,3,0,1,1,1,1,1,1,1
+syn-test-1013,the laptop was not in practice accurate this week,0,3,1,1,0,0,0,0,0,0
+syn-test-1014,the laptop was in practice helpful today,1,3,0,1,1,1,1,1,1,1
+syn-test-1015,the laptop was not in practice helpful today,0,3,1,1,0,0,0,0,0,0
+syn-test-1016,the laptop was in practice safe today,1,3,0,1,1,1,1,1,1,1
+syn-test-1017,the laptop was not in practice safe today,0,3,1,1,0,0,0,0,0,0
+syn-test-1018,the laptop was in practice clear today,1,3,0,1,1,1,1,1,1,1
+syn-test-1019,the laptop was not in practice clear today,0,3,1,1,0,0,0,0,0,0
+syn-test-1020,the laptop was in practice bad this week,0,3,0,0,1,0,0,0,0,0
+syn-test-1021,the laptop was never in practice bad this week,1,3,1,0,1,1,1,1,1,1
+syn-test-1022,the laptop was in practice faulty today,0,3,0,0,0,0,0,0,0,0
+syn-test-1023,the laptop was not in practice faulty today,1,3,1,0,0,1,1,1,1,1
+syn-test-1024,the laptop was in practice wrong yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-1025,the laptop was not in practice wrong yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-1026,the laptop was in practice useless today,0,3,0,0,0,0,0,0,0,0
+syn-test-1027,the laptop was never in practice useless today,1,3,1,0,1,1,1,1,1,1
+syn-test-1028,the laptop was in practice risky yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-1029,the laptop was n't in practice risky yesterday,1,3,1,0,1,1,1,1,1,1
+syn-test-1030,the laptop was in practice confusing this week,0,3,0,0,0,0,0,0,0,0
+syn-test-1031,the laptop was never in practice confusing this week,1,3,1,0,1,1,1,1,1,1
+syn-test-1032,the laptop was on balance good this week,1,3,0,1,1,1,1,1,1,1
+syn-test-1033,the laptop was never on balance good this week,0,3,1,1,1,0,0,0,0,0
+syn-test-1034,the laptop was on balance reliable this week,1,3,0,1,1,1,1,1,1,1
+syn-test-1035,the laptop was not on balance reliable this week,0,3,1,1,0,0,0,0,0,0
+syn-test-1036,the laptop was on balance accurate yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-1037,the laptop was never on balance accurate yesterday,0,3,1,1,1,0,0,0,0,0
+syn-test-1038,the laptop was on balance helpful today,1,3,0,1,1,1,1,1,1,1
+syn-test-1039,the laptop was never on balance helpful today,0,3,1,1,1,0,0,0,0,0
+syn-test-1040,the laptop was on balance safe today,1,3,0,1,1,1,1,1,1,1
+syn-test-1041,the laptop was never on balance safe today,0,3,1,1,1,0,0,0,0,0
+syn-test-1042,the laptop was on balance clear yesterday,1,3,0,1,1,1,1,1,1,1
+syn-test-1043,the laptop was n't on balance clear yesterday,0,3,1,1,0,0,0,0,0,0
+syn-test-1044,the laptop was on balance bad today,0,3,0,0,0,0,0,0,0,0
+syn-test-1045,the laptop was n't on balance bad today,1,3,1,0,0,1,1,1,1,1
+syn-test-1046,the laptop was on balance faulty this week,0,3,0,0,0,0,0,0,0,0
+syn-test-1047,the laptop was never on balance faulty this week,1,3,1,0,1,1,1,1,1,1
+syn-test-1048,the laptop was on balance wrong yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-1049,the laptop was n't on balance wrong yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-1050,the laptop was on balance useless this week,0,3,0,0,0,0,0,0,0,0
+syn-test-1051,the laptop was n't on balance useless this week,1,3,1,0,0,1,1,1,1,1
+syn-test-1052,the laptop was on balance risky yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-1053,the laptop was not on balance risky yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-1054,the laptop was on balance confusing this week,0,3,0,0,0,0,0,0,0,0
+syn-test-1055,the laptop was n't on balance confusing this week,1,3,1,0,0,1,1,1,1,1
+syn-test-1056,the laptop was for us good this week,1,3,0,1,1,1,1,1,1,1
+syn-test-1057,the laptop was n't for us good this week,0,3,1,1,0,0,0,0,0,0
+syn-test-1058,the laptop was for us reliable today,1,3,0,1,1,1,1,1,1,1
+syn-test-1059,the laptop was not for us reliable today,0,3,1,1,1,0,0,0,0,0
+syn-test-1060,the laptop was for us accurate today,1,3,0,1,1,1,1,1,1,1
+syn-test-1061,the laptop was not for us accurate today,0,3,1,1,1,0,0,0,0,0
+syn-test-1062,the laptop was for us helpful today,1,3,0,1,1,1,1,1,1,1
+syn-test-1063,the laptop was n't for us helpful today,0,3,1,1,0,0,0,0,0,0
+syn-test-1064,the laptop was for us safe today,1,3,0,1,1,1,1,1,1,1
+syn-test-1065,the laptop was not for us safe today,0,3,1,1,1,0,0,0,0,0
+syn-test-1066,the laptop was for us clear today,1,3,0,1,1,1,1,1,1,1
+syn-test-1067,the laptop was never for us clear today,0,3,1,1,0,0,0,0,0,0
+syn-test-1068,the laptop was for us bad this week,0,3,0,0,0,0,0,0,0,0
+syn-test-1069,the laptop was never for us bad this week,1,3,1,0,0,1,1,1,1,1
+syn-test-1070,the laptop was for us faulty yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-1071,the laptop was not for us faulty yesterday,1,3,1,0,1,1,1,1,1,1
+syn-test-1072,the laptop was for us wrong today,0,3,0,0,0,0,0,0,0,0
+syn-test-1073,the laptop was not for us wrong today,1,3,1,0,1,1,1,1,1,1
+syn-test-1074,the laptop was for us useless today,0,3,0,0,0,0,0,0,0,0
+syn-test-1075,the laptop was never for us useless today,1,3,1,0,0,1,1,1,1,1
+syn-test-1076,the laptop was for us risky this week,0,3,0,0,0,0,0,0,0,0
+syn-test-1077,the laptop was n't for us risky this week,1,3,1,0,0,1,1,1,1,1
+syn-test-1078,the laptop was for us confusing yesterday,0,3,0,0,0,0,0,0,0,0
+syn-test-1079,the laptop was never for us confusing yesterday,1,3,1,0,0,1,1,1,1,1
+syn-test-1080,the laptop was in my opinion good this week,1,4,0,1,1,1,1,1,1,1
+syn-test-1081,the laptop was not in my opinion good this week,0,4,1,1,0,0,0,0,0,0
+syn-test-1082,the laptop was in my opinion reliable today,1,4,0,1,1,1,1,1,1,1
+syn-test-1083,the laptop was never in my opinion reliable today,0,4,1,1,1,0,0,0,0,0
+syn-test-1084,the laptop was in my opinion accurate this week,1,4,0,1,1,1,1,1,1,1
+syn-test-1085,the laptop was not in my opinion accurate this week,0,4,1,1,0,0,0,0,0,0
+syn-test-1086,the laptop was in my opinion helpful yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-1087,the laptop was not in my opinion helpful yesterday,0,4,1,1,0,0,0,0,0,0
+syn-test-1088,the laptop was in my opinion safe today,1,4,0,1,1,1,1,1,1,1
+syn-test-1089,the laptop was not in my opinion safe today,0,4,1,1,0,0,0,0,0,0
+syn-test-1090,the laptop was in my opinion clear yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-1091,the laptop was n't in my opinion clear yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-1092,the laptop was in my opinion bad yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-1093,the laptop was not in my opinion bad yesterday,1,4,1,0,0,1,1,1,1,1
+syn-test-1094,the laptop was in my opinion faulty this week,0,4,0,0,0,0,0,0,0,0
+syn-test-1095,the laptop was never in my opinion faulty this week,1,4,1,0,1,1,1,1,1,1
+syn-test-1096,the laptop was in my opinion wrong today,0,4,0,0,0,0,0,0,0,0
+syn-test-1097,the laptop was n't in my opinion wrong today,1,4,1,0,1,1,1,1,1,1
+syn-test-1098,the laptop was in my opinion useless this week,0,4,0,0,0,0,0,0,0,0
+syn-test-1099,the laptop was never in my opinion useless this week,1,4,1,0,1,1,1,1,1,1
+syn-test-1100,the laptop was in my opinion risky this week,0,4,0,0,0,0,0,0,0,0
+syn-test-1101,the laptop was never in my opinion risky this week,1,4,1,0,1,1,1,1,1,1
+syn-test-1102,the laptop was in my opinion confusing yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-1103,the laptop was n't in my opinion confusing yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-1104,the laptop was for most users good yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-1105,the laptop was not for most users good yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-1106,the laptop was for most users reliable this week,1,4,0,1,1,1,1,1,1,1
+syn-test-1107,the laptop was n't for most users reliable this week,0,4,1,1,0,0,0,0,0,0
+syn-test-1108,the laptop was for most users accurate yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-1109,the laptop was n't for most users accurate yesterday,0,4,1,1,0,0,0,0,0,0
+syn-test-1110,the laptop was for most users helpful this week,1,4,0,1,1,1,1,1,1,1
+syn-test-1111,the laptop was not for most users helpful this week,0,4,1,1,1,0,0,0,0,0
+syn-test-1112,the laptop was for most users safe yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-1113,the laptop was never for most users safe yesterday,0,4,1,1,0,0,0,0,0,0
+syn-test-1114,the laptop was for most users clear today,1,4,0,1,1,1,1,1,1,1
+syn-test-1115,the laptop was not for most users clear today,0,4,1,1,1,0,0,0,0,0
+syn-test-1116,the laptop was for most users bad this week,0,4,0,0,0,0,0,0,0,0
+syn-test-1117,the laptop was not for most users bad this week,1,4,1,0,1,1,1,1,1,1
+syn-test-1118,the laptop was for most users faulty today,0,4,0,0,0,0,0,0,0,0
+syn-test-1119,the laptop was n't for most users faulty today,1,4,1,0,0,1,1,1,1,1
+syn-test-1120,the laptop was for most users wrong yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-1121,the laptop was never for most users wrong yesterday,1,4,1,0,0,1,1,1,1,1
+syn-test-1122,the laptop was for most users useless today,0,4,0,0,1,0,0,0,0,0
+syn-test-1123,the laptop was n't for most users useless today,1,4,1,0,0,1,1,1,1,1
+syn-test-1124,the laptop was for most users risky today,0,4,0,0,0,0,0,0,0,0
+syn-test-1125,the laptop was never for most users risky today,1,4,1,0,0,1,1,1,1,1
+syn-test-1126,the laptop was for most users confusing this week,0,4,0,0,0,0,0,0,0,0
+syn-test-1127,the laptop was n't for most users confusing this week,1,4,1,0,0,1,1,1,1,1
+syn-test-1128,the laptop was in the end good today,1,4,0,1,1,1,1,1,1,1
+syn-test-1129,the laptop was n't in the end good today,0,4,1,1,1,0,0,0,0,0
+syn-test-1130,the laptop was in the end reliable this week,1,4,0,1,1,1,1,1,1,1
+syn-test-1131,the laptop was not in the end reliable this week,0,4,1,1,0,0,0,0,0,0
+syn-test-1132,the laptop was in the end accurate yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-1133,the laptop was n't in the end accurate yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-1134,the laptop was in the end helpful today,1,4,0,1,1,1,1,1,1,1
+syn-test-1135,the laptop was never in the end helpful today,0,4,1,1,1,0,0,0,0,0
+syn-test-1136,the laptop was in the end safe this week,1,4,0,1,1,1,1,1,1,1
+syn-test-1137,the laptop was not in the end safe this week,0,4,1,1,0,0,0,0,0,0
+syn-test-1138,the laptop was in the end clear yesterday,1,4,0,1,1,1,1,1,1,1
+syn-test-1139,the laptop was n't in the end clear yesterday,0,4,1,1,1,0,0,0,0,0
+syn-test-1140,the laptop was in the end bad this week,0,4,0,0,0,0,0,0,0,0
+syn-test-1141,the laptop was never in the end bad this week,1,4,1,0,1,1,1,1,1,1
+syn-test-1142,the laptop was in the end faulty yesterday,0,4,0,0,0,0,0,0,0,0
+syn-test-1143,the laptop was never in the end faulty yesterday,1,4,1,0,1,1,1,1,1,1
+syn-test-1144,the laptop was in the end wrong this week,0,4,0,0,0,0,0,0,0,0
+syn-test-1145,the laptop was never in the end wrong this week,1,4,1,0,1,1,1,1,1,1
+syn-test-1146,the laptop was in the end useless this week,0,4,0,0,0,0,0,0,0,0
+syn-test-1147,the laptop was n't in the end useless this week,1,4,1,0,1,1,1,1,1,1
+syn-test-1148,the laptop was in the end risky today,0,4,0,0,0,0,0,0,0,0
+syn-test-1149,the laptop was n't in the end risky today,1,4,1,0,1,1,1,1,1,1
+syn-test-1150,the laptop was in the end confusing this week,0,4,0,0,0,0,0,0,0,0
+syn-test-1151,the laptop was n't in the end confusing this week,1,4,1,0,1,1,1,1,1,1
