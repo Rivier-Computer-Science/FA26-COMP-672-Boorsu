@@ -1,0 +1,134 @@
+{
+  "dropped_duplicates": {
+    "test": [],
+    "dev": [],
+    "train": [
+      "train-0940",
+      "train-1117",
+      "train-2421",
+      "train-2650",
+      "train-2867",
+      "train-3848",
+      "train-4120",
+      "train-4608",
+      "train-4810",
+      "train-4961",
+      "train-4991",
+      "train-5447"
+    ]
+  },
+  "train": {
+    "all": {
+      "n": 6908,
+      "positive": 3604,
+      "negative": 3304,
+      "percent_positive": 52.2
+    },
+    "negated": {
+      "n": 1253,
+      "positive": 484,
+      "negative": 769,
+      "percent_positive": 38.6
+    },
+    "not_negated": {
+      "n": 5655,
+      "positive": 3120,
+      "negative": 2535,
+      "percent_positive": 55.2
+    },
+    "adjacent": {
+      "n": 224,
+      "positive": 88,
+      "negative": 136,
+      "percent_positive": 39.3
+    },
+    "farther": {
+      "n": 655,
+      "positive": 270,
+      "negative": 385,
+      "percent_positive": 41.2
+    },
+    "no_target": {
+      "n": 374,
+      "positive": 126,
+      "negative": 248,
+      "percent_positive": 33.7
+    }
+  },
+  "dev": {
+    "all": {
+      "n": 872,
+      "positive": 444,
+      "negative": 428,
+      "percent_positive": 50.9
+    },
+    "negated": {
+      "n": 164,
+      "positive": 60,
+      "negative": 104,
+      "percent_positive": 36.6
+    },
+    "not_negated": {
+      "n": 708,
+      "positive": 384,
+      "negative": 324,
+      "percent_positive": 54.2
+    },
+    "adjacent": {
+      "n": 34,
+      "positive": 14,
+      "negative": 20,
+      "percent_positive": 41.2
+    },
+    "farther": {
+      "n": 73,
+      "positive": 25,
+      "negative": 48,
+      "percent_positive": 34.2
+    },
+    "no_target": {
+      "n": 57,
+      "positive": 21,
+      "negative": 36,
+      "percent_positive": 36.8
+    }
+  },
+  "test": {
+    "all": {
+      "n": 1821,
+      "positive": 909,
+      "negative": 912,
+      "percent_positive": 49.9
+    },
+    "negated": {
+      "n": 322,
+      "positive": 120,
+      "negative": 202,
+      "percent_positive": 37.3
+    },
+    "not_negated": {
+      "n": 1499,
+      "positive": 789,
+      "negative": 710,
+      "percent_positive": 52.6
+    },
+    "adjacent": {
+      "n": 52,
+      "positive": 19,
+      "negative": 33,
+      "percent_positive": 36.5
+    },
+    "farther": {
+      "n": 153,
+      "positive": 70,
+      "negative": 83,
+      "percent_positive": 45.8
+    },
+    "no_target": {
+      "n": 117,
+      "positive": 31,
+      "negative": 86,
+      "percent_positive": 26.5
+    }
+  }
+}
