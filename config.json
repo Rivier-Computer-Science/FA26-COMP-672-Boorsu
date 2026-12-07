@@ -8,5 +8,38 @@
       "test": "831169c7e2e429d6026e1bdbb542f33b636e3e596caad9602ebc953c205928b7"
     }
   },
-  "negation_cues": ["not", "never", "no", "n't"]
+  "negation_cues": [
+    "not",
+    "never",
+    "no",
+    "n't"
+  ],
+  "tuning": {
+    "min_df": [
+      1,
+      2
+    ],
+    "l2": [
+      1e-05,
+      3e-05,
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "hidden": [
+      16,
+      64
+    ],
+    "max_epochs": 30,
+    "tuning_seed": 0
+  },
+  "svd_dim": 16,
+  "mlp_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "bootstrap_iterations": 10000
 }
