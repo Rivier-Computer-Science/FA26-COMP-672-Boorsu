@@ -1,0 +1,196 @@
+{
+ "weights": {
+  "not": {
+   "unigram_lr": -1.4249588578471533,
+   "bigram_lr": -1.343404202490592
+  },
+  "n't": {
+   "unigram_lr": -3.5333551288538416,
+   "bigram_lr": -3.1068783071114057
+  },
+  "never": {
+   "unigram_lr": -0.04102804364227022,
+   "bigram_lr": -0.13985143289808852
+  },
+  "no": {
+   "unigram_lr": -2.5650734135306075,
+   "bigram_lr": -2.7973122198831044
+  },
+  "good": {
+   "unigram_lr": 2.018261317098157,
+   "bigram_lr": 1.9239052159259524
+  },
+  "bad": {
+   "unigram_lr": -3.623742823816521,
+   "bigram_lr": -3.793227712876473
+  },
+  "funny": {
+   "unigram_lr": 2.5304544460652867,
+   "bigram_lr": 2.677432350874862
+  },
+  "not good": {
+   "unigram_lr": null,
+   "bigram_lr": -0.5078015295622302
+  },
+  "not bad": {
+   "unigram_lr": null,
+   "bigram_lr": 0.21726446246251452
+  },
+  "not funny": {
+   "unigram_lr": null,
+   "bigram_lr": -0.44182132029854626
+  },
+  "n't good": {
+   "unigram_lr": null,
+   "bigram_lr": null
+  },
+  "never boring": {
+   "unigram_lr": null,
+   "bigram_lr": null
+  }
+ },
+ "cue_bigrams_most_negative": {
+  "is n't": -1.9280933304806498,
+  "does n't": -1.5548698997775698,
+  "not very": -1.1243242078630193,
+  "not a": -1.0202934104445014,
+  "'s not": -0.9473432796817858,
+  "has no": -0.9079887768583319,
+  "not an": -0.9032320692375037,
+  "never quite": -0.7788095706454189,
+  "does not": -0.7646462516336546,
+  "never rises": -0.7424994706506598,
+  "is never": -0.7238657808926,
+  "n't really": -0.7099410941894385
+ },
+ "cue_bigrams_most_positive": {
+  "not too": 1.343061817108988,
+  "not to": 1.3178908423832463,
+  "may not": 1.2320650972079628,
+  "not be": 0.9942306250663134,
+  "'s never": 0.7840440330467467,
+  "not only": 0.7185924441912175,
+  "a no": 0.6282614927553156,
+  "never fails": 0.6114061594063505,
+  "not half": 0.5953497886713895,
+  "never lets": 0.5843003842842635,
+  "n't be": 0.5539057511114702,
+  "wo n't": 0.5217686411213524
+ },
+ "adjacent_coverage": {
+  "test_sentences": 52,
+  "with_a_cue_sentiment_pair_in_vocabulary": 20
+ },
+ "ablation": {
+  "unigrams only": {
+   "added_bigrams": 0,
+   "all": 0.790531481068306,
+   "negated": 0.6906622262072499,
+   "negated_gain": {
+    "difference": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "fixed_by_new": 0,
+    "broken_by_new": 0
+   }
+  },
+  "+ cue next to sentiment word": {
+   "added_bigrams": 40,
+   "all": 0.7905469108732806,
+   "negated": 0.6893224699828473,
+   "negated_gain": {
+    "difference": -0.0013397562244026329,
+    "ci95": [
+     -0.012272011630900526,
+     0.008273225039402797
+    ],
+    "fixed_by_new": 1,
+    "broken_by_new": 1
+   }
+  },
+  "+ all bigrams with a cue": {
+   "added_bigrams": 295,
+   "all": 0.7904990963814493,
+   "negated": 0.7059360730593607,
+   "negated_gain": {
+    "difference": 0.01527384685211075,
+    "ci95": [
+     -0.005528978908964379,
+     0.03641131261405812
+    ],
+    "fixed_by_new": 7,
+    "broken_by_new": 2
+   }
+  },
+  "+ bigrams without a cue": {
+   "added_bigrams": 11819,
+   "all": 0.7999529190207156,
+   "negated": 0.7323301941390015,
+   "negated_gain": {
+    "difference": 0.04166796793175154,
+    "ci95": [
+     0.010235468860109629,
+     0.07448186376304204
+    ],
+    "fixed_by_new": 16,
+    "broken_by_new": 5
+   }
+  },
+  "+ all bigrams": {
+   "added_bigrams": 12114,
+   "all": 0.8026820599886814,
+   "negated": 0.7555668016194332,
+   "negated_gain": {
+    "difference": 0.06490457541218331,
+    "ci95": [
+     0.03330480370512585,
+     0.09950811736234884
+    ],
+    "fixed_by_new": 21,
+    "broken_by_new": 3
+   }
+  }
+ },
+ "negated_status": {
+  "adjacent": {
+   "both wrong": 12,
+   "both right": 37,
+   "broken": 2,
+   "fixed": 1
+  },
+  "farther": {
+   "both wrong": 35,
+   "both right": 104,
+   "fixed": 12,
+   "broken": 2
+  },
+  "no_target": {
+   "both right": 88,
+   "both wrong": 21,
+   "fixed": 8
+  }
+ },
+ "fixed_true_label": {
+  "1": 13,
+  "0": 8
+ },
+ "negated_predicted_negative": {
+  "unigram_lr": 219,
+  "bigram_lr": 214,
+  "true": 202
+ },
+ "error_rate_by_cue_count": {
+  "1 cue": {
+   "n": 292,
+   "unigram_lr": 0.2705479452054795,
+   "bigram_lr": 0.21232876712328766
+  },
+  "2+ cues": {
+   "n": 30,
+   "unigram_lr": 0.3333333333333333,
+   "bigram_lr": 0.3333333333333333
+  }
+ }
+}

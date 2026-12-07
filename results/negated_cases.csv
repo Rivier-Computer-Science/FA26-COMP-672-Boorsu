@@ -1,0 +1,323 @@
+id,label,group,distance,n_cues,status,prob_unigram,prob_bigram,top_bigram_model_features
+test-0000,0,no_target,,3,both right,0.074,0.111,no -1.25; anything -0.29; not -0.25; much -0.22; not much -0.16; much of +0.12
+test-0003,0,no_target,,1,both right,0.374,0.381,just -0.19; with +0.19; really -0.13; all -0.12; of its -0.11; remain -0.09
+test-0006,0,farther,2,1,both wrong,0.515,0.504,follow +0.19; advice -0.19; makes +0.16; worthwhile +0.15; almost -0.10; acting -0.08
+test-0016,1,farther,2,1,both wrong,0.368,0.447,n't -0.34; been -0.22; you +0.18; and +0.18; if +0.17; films +0.11
+test-0021,0,no_target,,1,both wrong,0.609,0.579,viewing +0.22; does not -0.20; not -0.19; saves +0.18; does -0.11; lives +0.11
+test-0027,1,farther,9,1,both right,0.771,0.788,always +0.37; and +0.37; or -0.33; but it +0.24; work +0.21; not a -0.20
+test-0030,1,no_target,,1,fixed,0.494,0.538,no -0.47; less -0.38; delivers +0.34; genre +0.23; a +0.13; movie -0.13
+test-0039,0,no_target,,1,both right,0.235,0.265,n't -0.46; do -0.26; clue -0.16; have -0.14; an +0.11; i -0.09
+test-0040,1,farther,15,1,both right,0.836,0.640,only -0.31; the only -0.25; delivers +0.24; warm +0.23; bring +0.18; to -0.18
+test-0052,1,adjacent,1,1,both wrong,0.219,0.257,n't -0.42; better than +0.31; does n't -0.29; dumb -0.21; average +0.14; movie -0.13
+test-0054,0,farther,3,1,both right,0.445,0.321,n't -0.39; does n't -0.27; just -0.22; an easy -0.15; take +0.15; barbershop +0.13
+test-0068,0,farther,2,2,both right,0.210,0.221,n't -0.49; is n't -0.44; good +0.37; n't really -0.22; tv -0.21; really -0.19
+test-0071,0,adjacent,1,1,both right,0.091,0.101,bad -1.10; like -0.45; terrible -0.29; and +0.17; more like -0.17; had a -0.15
+test-0077,0,farther,6,1,both right,0.221,0.309,no -0.37; less -0.30; tired -0.29; while +0.25; action -0.23; and +0.17
+test-0080,0,no_target,,1,both right,0.276,0.232,so -0.20; not -0.20; for the -0.19; much -0.17; not so -0.15; a movie -0.14
+test-0086,0,no_target,,1,both right,0.325,0.355,you +0.32; n't -0.31; nothing -0.31; seen +0.15; half -0.13; here -0.13
+test-0098,0,farther,2,1,both right,0.259,0.285,n't -0.42; does n't -0.29; with +0.23; a +0.13; the audience +0.13; to -0.13
+test-0106,1,adjacent,1,1,both right,0.615,0.633,no -0.33; spectacular +0.18; and +0.15; creative +0.13; piece +0.12; piece of +0.12
+test-0110,0,farther,4,2,both right,0.209,0.216,n't -0.61; does n't -0.42; great +0.39; weak -0.18; for a -0.17; does -0.17
+test-0117,1,farther,2,1,both right,0.684,0.590,while +0.28; impressive +0.28; its own -0.22; as -0.19; not -0.17; makes +0.17
+test-0134,1,farther,2,1,both right,0.779,0.782,manages +0.27; manages to +0.25; still +0.22; not -0.16; uplifting +0.14; one of +0.12
+test-0136,1,farther,2,1,both right,0.670,0.701,and +0.31; human +0.28; party -0.11; all -0.10; shame -0.10; to -0.09
+test-0138,1,farther,6,1,fixed,0.480,0.547,you +0.41; n't -0.39; which -0.19; even if +0.19; much -0.15; transcends +0.11
+test-0142,1,farther,15,1,both right,0.773,0.681,works +0.47; but the -0.33; and +0.21; not -0.19; average +0.14; comedies +0.13
+test-0143,0,adjacent,1,1,both wrong,0.715,0.525,no -0.54; love +0.48; great +0.30; with +0.26; with no -0.22; for the -0.21
+test-0149,0,farther,5,1,both wrong,0.677,0.621,funny +0.32; n't -0.29; good +0.22; with +0.16; and +0.15; so -0.14
+test-0152,0,no_target,,1,both right,0.067,0.057,no -2.80
+test-0154,0,farther,3,1,both right,0.244,0.259,like -0.23; been -0.23; have been -0.21; long -0.20; and +0.18; romantic +0.14
+test-0155,0,no_target,,1,both right,0.169,0.178,or -0.37; tedious -0.35; that it -0.22; so -0.19; impossible to -0.19; not -0.18
+test-0173,0,farther,2,2,both right,0.351,0.435,funny +0.35; not -0.29; tv -0.27; jokes -0.22; and +0.16; so -0.15
+test-0176,1,farther,2,1,both wrong,0.429,0.432,no -0.39; and +0.18; makes +0.16; equivalent -0.14; equivalent of -0.14; major -0.12
+test-0180,0,no_target,,1,both right,0.230,0.198,too -0.55; feels -0.38; like -0.23; too much -0.21; like a -0.21; well +0.19
+test-0189,1,farther,7,1,both right,0.597,0.572,heart +0.45; just -0.24; not -0.19; universal +0.19; the heart +0.15; more -0.14
+test-0190,0,no_target,,1,fixed,0.598,0.484,n't -0.26; year +0.24; us +0.18; does n't -0.18; why -0.17; a +0.16
+test-0203,0,no_target,,1,both right,0.108,0.203,n't -0.73; boring -0.55; did n't -0.26; we did +0.20; did -0.14; we +0.14
+test-0205,0,no_target,,1,both right,0.334,0.292,n't -0.59; does n't -0.40; does -0.16; enough +0.13; undercover +0.08; undercover brother +0.08
+test-0215,0,farther,3,1,both right,0.143,0.136,n't -0.37; is n't -0.33; just -0.21; mildly -0.18; n't much -0.16; amusing +0.15
+test-0225,1,farther,2,1,broken,0.507,0.399,n't -0.36; rare +0.31; does n't -0.24; honest +0.24; like -0.24; that it -0.19
+test-0229,0,farther,2,2,both right,0.438,0.418,not very -0.42; funny +0.31; and +0.29; not -0.25; action -0.20; is a +0.17
+test-0230,0,farther,3,1,both right,0.208,0.251,as -0.33; n't -0.32; unfortunately -0.31; or -0.29; is n't -0.28; good +0.24
+test-0239,1,farther,6,1,both right,0.875,0.830,performances +0.27; and +0.16; effective +0.16; imagery +0.15; offers +0.15; gorgeous +0.14
+test-0253,0,farther,8,1,both right,0.145,0.210,or -0.38; taken -0.22; as -0.21; promise -0.17; much -0.16; as they +0.15
+test-0258,1,no_target,,1,both right,0.821,0.869,cinema +0.31; our +0.30; may not +0.26; not be +0.21; memorable +0.20; and +0.18
+test-0264,1,no_target,,1,both right,0.803,0.709,drama +0.21; well +0.18; with +0.18; and +0.17; visually +0.13; plotted -0.12
+test-0270,0,no_target,,1,both right,0.312,0.359,while +0.44; sadly -0.33; not -0.27; low -0.21; making -0.11; hewitt -0.06
+test-0272,0,no_target,,1,both wrong,0.649,0.603,deeply +0.47; not -0.29; faith +0.25; is not -0.14; of faith +0.12; very -0.10
+test-0276,0,farther,3,1,both right,0.124,0.165,n't -0.66; cliches -0.38; any -0.36; do -0.36; expect +0.17; in this +0.12
+test-0280,1,adjacent,1,1,both wrong,0.253,0.333,no -0.41; problem -0.30; to -0.22; and +0.19; queen -0.19; has a +0.15
+test-0291,1,farther,2,1,both right,0.655,0.717,bond +0.29; good +0.19; better than +0.18; but it +0.16; great +0.16; still +0.16
+test-0301,1,farther,17,2,both wrong,0.272,0.308,n't -0.48; is n't -0.21; film +0.19; but it +0.16; a narrative +0.15; to -0.14
+test-0304,0,no_target,,1,both right,0.149,0.196,minutes -0.48; n't -0.27; why -0.18; to -0.16; do -0.15; sustain -0.12
+test-0309,1,no_target,,1,both right,0.725,0.703,too -0.55; works +0.39; n't -0.34; well +0.19; with +0.19; and +0.18
+test-0322,0,no_target,,1,both right,0.120,0.177,n't -0.39; action -0.28; so -0.19; trite -0.14; even -0.11; 51 -0.10
+test-0328,0,farther,3,1,both right,0.346,0.340,too -0.51; was -0.46; heart +0.34; n't -0.32; meant -0.20; well +0.18
+test-0332,0,no_target,,1,both right,0.234,0.213,n't -0.34; world +0.27; n't really -0.15; bag -0.14; out -0.13; really -0.13
+test-0347,0,no_target,,1,both right,0.175,0.316,not to +0.27; length -0.19; just -0.18; with +0.18; heavy -0.18; you +0.17
+test-0354,0,no_target,,1,both right,0.385,0.417,no -0.43; just -0.21; dots +0.16; there is +0.10; fine +0.10; sense of +0.08
+test-0355,0,no_target,,1,both right,0.190,0.190,n't -0.43; ultimately -0.32; does n't -0.30; why -0.29; someone -0.26; kids +0.19
+test-0360,1,no_target,,1,both wrong,0.245,0.250,another -0.24; just -0.19; run -0.18; 's not -0.17; not -0.15; film +0.14
+test-0361,0,no_target,,1,both right,0.397,0.390,funny +0.35; spielberg +0.24; off -0.23; do -0.17; would -0.16; premise -0.15
+test-0366,0,farther,17,1,both right,0.296,0.318,any -0.20; do -0.20; under -0.18; not -0.16; age +0.16; taking +0.14
+test-0381,1,no_target,,1,both right,0.540,0.570,funny +0.29; you +0.27; and +0.27; n't -0.26; to -0.16; next -0.15
+test-0389,1,farther,3,1,both right,0.817,0.810,definitely +0.21; terrific +0.20; performances +0.19; may not +0.16; but it +0.15; not be +0.13
+test-0390,0,no_target,,1,both right,0.458,0.386,documentary +0.41; seems -0.27; still +0.26; for a -0.23; just -0.23; not -0.19
+test-0395,0,farther,3,2,both right,0.165,0.300,no -0.50; good +0.34; any -0.25; as -0.23; 's not -0.22; not -0.20
+test-0399,0,no_target,,1,fixed,0.556,0.467,but the -0.52; ends -0.37; well +0.36; moments +0.23; all -0.21; comic +0.21
+test-0400,0,farther,6,1,both right,0.311,0.286,good +0.33; movie -0.27; thing -0.26; not -0.20; a good +0.19; same -0.16
+test-0404,0,adjacent,1,1,both right,0.457,0.393,and +0.30; n't -0.29; terrific +0.27; is n't -0.26; smart +0.24; boring -0.22
+test-0412,1,farther,2,1,both wrong,0.121,0.077,bad -1.18; at all -0.42; not a -0.41; not -0.32; journey +0.32; a bad -0.32
+test-0417,1,farther,3,1,both right,0.537,0.572,wonderful +0.30; n't -0.30; performance +0.24; does n't -0.20; is a +0.18; with +0.16
+test-0424,0,farther,2,1,both right,0.336,0.303,too -0.50; funny +0.35; always +0.33; and +0.33; n't -0.32; or -0.29
+test-0434,1,farther,4,1,both right,0.894,0.838,and +0.34; rich +0.21; creates +0.16; film +0.13; whose +0.13; visually +0.13
+test-0436,0,no_target,,1,both right,0.044,0.066,too -1.28; or -0.25; loud -0.21; over -0.20; another -0.19; long -0.15
+test-0443,0,farther,7,1,both right,0.366,0.373,n't -0.31; depressing -0.29; us +0.22; do -0.17; with +0.17; a +0.15
+test-0449,0,adjacent,1,1,both right,0.288,0.285,and +0.40; n't -0.39; like -0.26; to make -0.23; i did -0.18; and his +0.17
+test-0452,0,no_target,,1,both right,0.342,0.269,no -0.67; the movie -0.40; makes +0.26; movie -0.18; no sense -0.12; absolutely +0.08
+test-0458,1,adjacent,1,1,both wrong,0.341,0.370,fails -0.49; us +0.43; fails to -0.31; never fails +0.28; to -0.18; engage -0.12
+test-0461,1,farther,3,1,both right,0.821,0.711,no -0.36; means +0.20; perfect +0.20; and +0.17; charm +0.15; film +0.13
+test-0464,0,no_target,,1,both right,0.071,0.138,no -1.24; more -0.36; no more -0.22
+test-0466,0,farther,7,1,both right,0.156,0.155,n't -0.41; or -0.37; plot -0.36; for a -0.23; i did -0.19; their +0.16
+test-0469,0,no_target,,1,both wrong,0.679,0.670,and +0.30; mixes +0.13; but +0.11; she +0.10; stirs +0.09; never -0.04
+test-0473,1,farther,5,1,both wrong,0.402,0.356,no -0.38; human +0.32; script -0.25; mr +0.16; a script -0.14; for his +0.13
+test-0482,1,no_target,,1,both wrong,0.233,0.250,sinks -0.38; exploitation -0.27; rrb -0.15; into -0.13; lrb -0.10; never -0.05
+test-0486,1,farther,3,1,both wrong,0.211,0.370,to -0.24; not to +0.22; run -0.15; knows how +0.13; not -0.12; knows +0.11
+test-0492,0,no_target,,1,both right,0.303,0.311,com -0.23; any -0.22; and +0.21; so -0.19; builds +0.18; rambling -0.11
+test-0496,0,no_target,,1,both right,0.187,0.184,and +0.31; n't -0.30; ultimately -0.22; jokes -0.21; does n't -0.20; more -0.20
+test-0501,0,farther,6,1,both right,0.321,0.331,save -0.28; not -0.27; even -0.16; not even -0.12; can +0.09; brothers +0.08
+test-0503,1,farther,3,1,both wrong,0.371,0.360,bad -0.55; too -0.53; performances +0.29; thanks to +0.19; not a -0.19; and +0.17
+test-0508,0,farther,18,1,both right,0.369,0.375,only -0.31; n't -0.29; the only -0.25; scene -0.22; is a +0.18; thing -0.17
+test-0520,0,adjacent,1,1,both right,0.313,0.360,where -0.21; feeling +0.17; you +0.16; all the -0.16; which -0.15; infuriating -0.14
+test-0527,0,no_target,,1,both right,0.278,0.329,not -0.28; by -0.24; characters -0.18; but +0.11; by characters -0.09; but by -0.02
+test-0528,0,no_target,,1,both wrong,0.641,0.615,man +0.26; you +0.21; buy the -0.19; buy -0.18; being a +0.17; stuff +0.14
+test-0530,0,farther,2,3,both right,0.251,0.288,no -0.89; real +0.37; family +0.25; plot -0.23; action -0.19; no real -0.17
+test-0545,0,farther,5,1,fixed,0.531,0.419,fun +0.42; n't -0.30; failure -0.24; does n't -0.20; means +0.18; and +0.15
+test-0548,0,adjacent,1,1,both right,0.438,0.351,thing -0.29; you +0.25; and +0.25; not -0.22; hour -0.18; an hour -0.15
+test-0550,0,no_target,,1,both right,0.345,0.374,n't -0.34; then -0.18; and +0.18; would -0.17; subtle +0.17; monster -0.14
+test-0554,1,no_target,,1,both right,0.566,0.545,you +0.29; n't -0.28; to -0.25; like -0.19; down -0.18; like a -0.17
+test-0566,1,farther,7,1,fixed,0.498,0.563,works +0.39; no -0.39; better than +0.25; reason -0.17; than its +0.15; simply -0.12
+test-0567,0,no_target,,1,both wrong,0.555,0.537,not -0.19; storytelling is +0.12; movies +0.10; that +0.07; what +0.07; movies are +0.06
+test-0572,1,farther,8,1,both wrong,0.394,0.439,n't -0.44; do -0.24; run -0.24; and +0.23; see +0.20; the big +0.13
+test-0575,0,farther,11,1,fixed,0.507,0.483,you +0.35; every -0.21; unless -0.18; not -0.15; see +0.15; see it +0.14
+test-0584,1,farther,4,1,both right,0.650,0.612,n't -0.31; sweet +0.27; perfect +0.19; do -0.17; with +0.17; life +0.15
+test-0608,0,farther,2,1,both right,0.422,0.408,still +0.28; not -0.20; point -0.12; not quite +0.10; the point -0.10; 'm not -0.08
+test-0612,1,farther,5,1,both wrong,0.211,0.327,no -0.42; like -0.25; thing -0.22; affection +0.18; for the -0.17; monster -0.15
+test-0620,1,farther,2,1,both right,0.823,0.782,our +0.50; and +0.31; us +0.21; except -0.15; is never -0.14; makes +0.13
+test-0629,1,adjacent,1,1,both right,0.626,0.650,no -0.42; or -0.35; performances +0.33; spectacular +0.23; the performances +0.15; film +0.15
+test-0643,0,adjacent,1,2,both right,0.136,0.162,no -0.51; n't -0.46; is n't -0.41; the movie -0.31; will +0.15; movie -0.14
+test-0644,0,farther,8,1,both right,0.360,0.210,feels -0.40; n't -0.36; world +0.29; like -0.24; like a -0.22; well +0.20
+test-0652,0,adjacent,1,1,both right,0.358,0.384,down -0.19; me -0.19; and +0.16; as -0.16; not -0.14; as a -0.13
+test-0658,1,no_target,,1,both right,0.665,0.685,human +0.33; life +0.17; cho +0.16; not -0.16; cho 's +0.15; her +0.11
+test-0670,0,adjacent,1,2,both right,0.231,0.208,n't -0.36; does n't -0.24; like -0.24; pay -0.20; stunning +0.17; not -0.16
+test-0671,0,adjacent,1,1,both right,0.390,0.397,like -0.36; no -0.30; world +0.22; inconsequential -0.20; ultimately -0.20; for a -0.15
+test-0674,0,no_target,,1,both right,0.372,0.316,human +0.37; title -0.27; the movie -0.27; and +0.20; than a -0.18; not -0.18
+test-0677,0,farther,2,6,both right,0.354,0.276,not -0.63; not a -0.40; the movie -0.16; is not -0.15; a +0.15; not an -0.14
+test-0678,0,farther,5,1,both right,0.073,0.144,bad -1.53; only -0.32; but also +0.23; script -0.23; also +0.19; of its -0.19
+test-0684,0,farther,4,2,both wrong,0.576,0.574,not -0.29; us +0.23; to -0.19; and +0.17; enough +0.15; bother -0.13
+test-0692,0,no_target,,1,both right,0.158,0.185,n't -0.32; where -0.22; down -0.20; just -0.18; you +0.17; and +0.17
+test-0696,0,farther,6,1,both right,0.279,0.299,another -0.24; jokes -0.24; to -0.20; and +0.18; poo -0.17; to let +0.15
+test-0710,1,farther,8,1,both right,0.874,0.814,cinema +0.34; often +0.31; pure +0.22; with +0.21; and +0.20; not -0.17
+test-0711,1,farther,8,1,both wrong,0.326,0.330,n't -0.37; been -0.24; man +0.24; do -0.20; and +0.19; think -0.16
+test-0712,1,no_target,,1,both wrong,0.479,0.406,no -0.54; fashioned +0.29; with +0.26; question -0.17; more -0.16; laughs -0.14
+test-0714,1,farther,16,1,both wrong,0.356,0.350,only -0.34; but the -0.26; was -0.24; creates +0.16; not -0.15; the time -0.14
+test-0719,0,farther,4,1,both right,0.193,0.225,n't -0.35; does n't -0.24; violence -0.21; and +0.18; mindless -0.15; it should -0.14
+test-0722,1,farther,10,1,both wrong,0.471,0.358,charm +0.34; 's not -0.18; not -0.17; much -0.14; adaptation +0.14; there 's -0.14
+test-0724,1,no_target,,1,both right,0.671,0.574,'s not -0.21; not -0.19; yet +0.16; barbershop +0.14; he 's +0.13; way +0.10
+test-0726,1,farther,2,1,both wrong,0.385,0.444,n't -0.35; look +0.24; look at +0.20; do -0.19; enjoy +0.19; n't really -0.16
+test-0732,0,no_target,,1,both right,0.216,0.202,too -0.41; no -0.29; and +0.27; all -0.26; michael +0.19; tries -0.16
+test-0734,0,no_target,,1,both right,0.188,0.357,feels -0.33; only -0.32; but also +0.23; over -0.23; action -0.22; drama +0.19
+test-0737,1,farther,3,2,both wrong,0.078,0.154,no -0.40; feels -0.39; scene -0.26; long -0.20; running -0.17; there 's -0.14
+test-0739,1,farther,2,1,both right,0.790,0.754,entertaining +0.37; and +0.31; or -0.28; still +0.19; also +0.19; not -0.14
+test-0740,0,adjacent,1,1,both right,0.282,0.422,no -0.34; with +0.33; pretentious -0.33; nonsense -0.17; whole -0.16; ability +0.15
+test-0745,0,adjacent,1,1,both right,0.439,0.481,n't -0.28; we +0.21; that we +0.21; do -0.16; deserve -0.15; art +0.14
+test-0753,1,farther,2,1,fixed,0.452,0.506,no -0.45; like -0.27; still +0.25; pleasures +0.18; this version +0.12; predecessor +0.12
+test-0758,1,farther,4,1,both wrong,0.318,0.310,another -0.29; not a -0.23; attempt -0.21; not -0.18; think -0.18; entertainment +0.16
+test-0762,1,farther,15,1,both wrong,0.392,0.483,were -0.50; and +0.41; n't -0.26; human +0.25; or -0.24; as -0.20
+test-0768,1,farther,2,1,both wrong,0.146,0.146,n't -0.59; or -0.55; is n't -0.53; performance +0.49; weak -0.36; n't a -0.22
+test-0773,1,no_target,,1,both right,0.823,0.831,no -0.33; hilarious +0.31; manages +0.23; manages to +0.21; cast +0.16; with +0.16
+test-0779,0,no_target,,1,both right,0.473,0.341,off -0.39; like -0.36; like a -0.32; and +0.28; film +0.22; take +0.21
+test-0781,0,farther,7,2,both right,0.109,0.149,no -0.34; n't -0.30; which -0.15; reason -0.15; their +0.12; much -0.12
+test-0783,0,no_target,,1,both wrong,0.709,0.669,always +0.42; and +0.42; smart +0.33; off -0.29; might -0.18; and always +0.14
+test-0789,0,no_target,,1,both right,0.397,0.396,only -0.28; to -0.16; of them -0.13; cho +0.13; interest -0.12; not -0.12
+test-0808,0,no_target,,1,both right,0.104,0.186,n't -0.47; or -0.43; minutes -0.41; would -0.23; n't be +0.16; it would -0.14
+test-0809,1,adjacent,1,1,both right,0.541,0.582,you +0.35; with +0.19; not -0.15; see +0.15; might -0.15; want to -0.14
+test-0815,1,farther,5,1,both right,0.644,0.605,best +0.30; n't -0.28; is n't -0.25; but it +0.19; comes -0.17; work +0.17
+test-0821,0,farther,3,2,fixed,0.580,0.440,n't -0.37; perfectly +0.29; does n't -0.25; and +0.19; never quite -0.19; barry +0.16
+test-0836,1,no_target,,1,both right,0.681,0.704,human +0.35; into the +0.20; and +0.19; life +0.18; so -0.18; not -0.17
+test-0837,0,no_target,,1,both right,0.315,0.277,and +0.32; n't -0.31; off -0.23; do -0.17; just -0.17; 's just -0.14
+test-0846,0,farther,12,1,both right,0.391,0.340,no -0.27; house -0.15; ends -0.14; well +0.13; french +0.13; with +0.13
+test-0848,1,farther,8,1,both right,0.580,0.533,sweet +0.38; me -0.27; call -0.20; animated +0.20; not -0.20; film +0.18
+test-0858,0,farther,3,1,both right,0.147,0.172,n't -0.36; does n't -0.24; ends -0.21; and +0.18; at a -0.15; get -0.14
+test-0860,1,no_target,,1,both right,0.709,0.601,works +0.36; funny +0.35; only -0.34; different +0.19; that it -0.17; provocative +0.17
+test-0862,1,no_target,,1,both wrong,0.224,0.332,no -0.43; less -0.35; where -0.27; with +0.21; would -0.19; film +0.15
+test-0869,0,no_target,,1,both right,0.086,0.137,n't -0.52; rent -0.29; do -0.28; then -0.27; and +0.27; video -0.24
+test-0877,1,farther,15,1,both right,0.671,0.793,were -0.25; may not +0.19; compelling +0.19; but it +0.18; a compelling +0.17; the dramatic -0.12
+test-0880,0,farther,2,1,broken,0.418,0.516,and +0.42; weird -0.20; not -0.18; role +0.17; here -0.17; and they +0.17
+test-0906,1,adjacent,1,2,both wrong,0.210,0.195,n't -0.58; me -0.18; to make -0.17; do -0.16; frontal -0.13; full frontal -0.13
+test-0920,0,farther,10,1,both right,0.489,0.429,funny +0.46; action -0.29; not a -0.24; and +0.21; so -0.20; not -0.19
+test-0923,0,adjacent,1,1,both right,0.374,0.366,keep +0.33; or -0.26; same -0.20; us +0.20; the same -0.17; every -0.17
+test-0924,0,farther,4,1,both right,0.428,0.350,not an -0.35; not -0.25; entire -0.15; there is +0.15; honesty +0.14; an +0.13
+test-0925,0,adjacent,1,1,both right,0.347,0.298,n't -0.35; is n't -0.31; harder -0.30; us +0.25; with +0.19; and +0.18
+test-0927,0,farther,3,1,both right,0.104,0.133,bad -0.55; bland -0.34; n't -0.33; is n't -0.30; script -0.25; with +0.18
+test-0929,0,farther,6,1,both wrong,0.649,0.532,feels -0.38; best +0.37; like -0.23; great +0.22; like a -0.21; a +0.16
+test-0934,1,farther,10,2,both right,0.553,0.609,no -0.32; n't -0.29; does n't -0.20; but it +0.19; light +0.15; and +0.15
+test-0946,0,no_target,,1,both right,0.288,0.324,you +0.32; buy the -0.29; not -0.28; might -0.28; buy -0.28; ideas +0.08
+test-0949,1,farther,14,1,both right,0.769,0.780,nice +0.19; with +0.18; 's a +0.16; not -0.15; those +0.14; will +0.11
+test-0954,1,no_target,,1,both right,0.877,0.718,us +0.43; n't -0.31; real +0.28; rare +0.27; gives +0.19; culture +0.18
+test-0960,0,adjacent,1,1,both right,0.104,0.113,horrible -0.53; mediocre -0.52; just -0.38; 's not -0.33; not -0.31; it 's +0.07
+test-0966,1,farther,4,1,both right,0.862,0.783,entertaining +0.52; good +0.32; not a -0.24; and +0.22; 's a +0.20; not -0.19
+test-0972,0,farther,3,1,both right,0.432,0.282,n't -0.60; worth +0.55; is n't -0.53; n't a -0.22; friday -0.13; waiting for +0.13
+test-0976,1,farther,9,1,both wrong,0.470,0.347,but the -0.37; 's not -0.22; not -0.21; fare +0.15; even -0.13; exactly -0.11
+test-0996,1,farther,9,1,both wrong,0.167,0.199,no -0.37; only -0.35; nothing -0.33; less -0.30; performances +0.28; any -0.18
+test-1001,0,no_target,,1,both right,0.481,0.349,n't -0.33; us +0.23; does n't -0.23; work +0.19; and +0.17; modern +0.15
+test-1009,0,no_target,,1,both right,0.388,0.480,n't -0.34; like -0.23; is a +0.21; with +0.19; test -0.14; taste -0.11
+test-1014,0,no_target,,1,both right,0.227,0.227,only -0.31; off -0.21; to -0.18; and +0.15; does not -0.14; so -0.14
+test-1026,0,no_target,,2,both right,0.059,0.077,flat -0.38; no -0.38; n't -0.34; or -0.31; does n't -0.23; do -0.18
+test-1035,1,farther,13,1,fixed,0.475,0.507,may not +0.27; like -0.24; but it +0.24; like a -0.22; not -0.16; get -0.15
+test-1036,1,no_target,,1,both right,0.711,0.777,may not +0.29; not be +0.24; not -0.18; debut +0.15; feature debut +0.14; may +0.13
+test-1041,1,farther,3,1,both right,0.569,0.532,to -0.36; enjoyable +0.27; were -0.23; world +0.19; reality -0.16; to make -0.14
+test-1043,1,farther,6,1,both right,0.718,0.738,human +0.29; moving +0.27; while +0.23; to -0.18; never quite -0.16; has a +0.12
+test-1046,0,farther,6,1,fixed,0.581,0.482,like -0.30; and +0.23; n't -0.22; summer +0.17; every -0.14; like a -0.13
+test-1049,0,no_target,,1,both right,0.234,0.265,another -0.23; to make -0.19; and +0.17; anything -0.17; gags -0.15; not -0.15
+test-1052,0,farther,3,2,both right,0.419,0.499,and +0.21; ho -0.20; n't -0.20; is n't -0.18; but it +0.13; is more +0.12
+test-1056,0,no_target,,1,both wrong,0.558,0.615,with +0.31; manages +0.22; manages to +0.20; where -0.20; but it +0.19; every -0.18
+test-1062,0,adjacent,1,1,both wrong,0.582,0.561,no -0.41; fantastic +0.24; spectacular +0.22; disguise -0.20; and +0.19; emptiness -0.10
+test-1073,0,farther,2,1,both right,0.186,0.221,already -0.25; the movie -0.22; meant -0.20; to -0.19; and +0.17; not -0.15
+test-1084,1,farther,14,1,both right,0.555,0.700,too -0.54; heart +0.36; not too +0.31; still +0.21; you +0.18; and +0.18
+test-1091,0,farther,11,1,both right,0.288,0.335,every -0.18; me -0.18; studio -0.15; animated +0.13; not -0.13; cartoon -0.12
+test-1096,0,farther,2,1,both wrong,0.682,0.703,film +0.31; good +0.29; 's never +0.20; a +0.18; sign -0.17; a good +0.16
+test-1098,1,no_target,,1,fixed,0.498,0.521,was -0.35; filmmaker +0.18; may +0.16; will +0.15; become -0.13; few -0.10
+test-1130,0,farther,2,1,both right,0.247,0.384,not be +0.27; which -0.22; not -0.20; oedekerk -0.17; should -0.09; which he +0.08
+test-1131,0,adjacent,1,1,both right,0.372,0.492,n't -0.27; to -0.25; do -0.15; with +0.15; you +0.14; and +0.14
+test-1134,0,farther,6,1,both right,0.386,0.470,n't -0.33; do -0.18; and +0.17; their +0.13; actors +0.13; roles +0.10
+test-1139,0,no_target,,1,both right,0.369,0.318,n't -0.34; problem -0.27; the problem -0.24; problem with -0.21; just -0.19; with +0.19
+test-1140,1,no_target,,1,fixed,0.478,0.526,n't -0.31; to -0.19; do -0.17; you +0.16; and +0.16; this film +0.14
+test-1150,1,no_target,,1,both right,0.701,0.580,powerful +0.38; only -0.35; and +0.34; the only -0.28; writing -0.16; life +0.16
+test-1155,0,farther,8,1,both right,0.293,0.355,no -0.46; and +0.43; with +0.22; apparently -0.17; low -0.15; movie -0.13
+test-1165,0,adjacent,1,1,both right,0.178,0.264,too -0.92; funny +0.32; n't -0.29; cast +0.16; and +0.15; seriously -0.13
+test-1166,0,no_target,,1,both right,0.389,0.389,you +0.35; n't -0.34; long -0.19; video -0.15; at a -0.14; n't be +0.12
+test-1168,0,farther,2,1,both wrong,0.806,0.700,no -0.33; and +0.30; letdown -0.18; still +0.18; cast +0.16; with +0.16
+test-1170,0,farther,10,1,both right,0.203,0.239,or -0.25; generic -0.24; fails -0.22; another -0.19; well +0.15; remake -0.15
+test-1172,1,adjacent,1,1,both right,0.653,0.630,and +0.30; and a +0.27; like -0.19; a +0.18; great +0.18; 's not -0.14
+test-1174,0,no_target,,1,both right,0.091,0.148,n't -0.30; or -0.28; is n't -0.27; lame -0.26; thinks -0.18; thing -0.18
+test-1177,0,no_target,,1,both wrong,0.677,0.513,not an -0.22; well +0.20; with +0.19; not -0.16; simply -0.13; well be -0.12
+test-1182,0,no_target,,1,both right,0.269,0.294,no -0.54; thing -0.28; with +0.26; of no -0.09; brainless -0.09; such -0.06
+test-1187,1,farther,2,1,both wrong,0.343,0.182,n't -0.92; is n't -0.82; great +0.59; n't it -0.25; is -0.06; it -0.02
+test-1193,1,adjacent,1,2,both right,0.602,0.570,no -0.50; our +0.38; and +0.23; were -0.21; idea -0.19; is a +0.14
+test-1196,0,no_target,,1,both right,0.079,0.121,n't -0.60; does n't -0.41; anything -0.31; much -0.23; to -0.18; does -0.16
+test-1204,0,no_target,,1,both right,0.229,0.267,n't -0.39; is n't -0.35; and +0.20; disappointing -0.17; hour -0.15; to -0.12
+test-1205,1,farther,3,1,both wrong,0.380,0.443,been -0.21; me -0.20; pleasure +0.16; dickens +0.13; had -0.13; much -0.13
+test-1207,0,no_target,,1,both right,0.289,0.299,n't -0.34; dialogue -0.25; still +0.21; to -0.20; you +0.18; all the -0.18
+test-1219,0,farther,9,1,both wrong,0.756,0.637,no -0.40; you +0.37; french +0.20; and +0.19; see +0.16; see it +0.15
+test-1222,1,adjacent,1,1,both right,0.653,0.579,beautifully +0.36; n't -0.33; so -0.31; and +0.17; help +0.15; lee +0.11
+test-1224,1,no_target,,1,both right,0.574,0.562,not to +0.28; the movie -0.23; stirring +0.21; and +0.18; not -0.16; movie -0.11
+test-1225,1,farther,10,1,both right,0.819,0.761,performances +0.29; and +0.17; charm +0.15; certainly +0.15; not -0.15; though the +0.14
+test-1227,1,farther,12,1,both wrong,0.418,0.467,no -0.42; good +0.29; with +0.21; more -0.12; intentions -0.12; to -0.11
+test-1228,0,farther,24,1,both right,0.385,0.374,dull -0.47; manages +0.25; devoid -0.22; devoid of -0.22; history +0.19; modest +0.16
+test-1229,1,farther,7,1,both right,0.762,0.619,and +0.49; definitely +0.29; treat +0.27; while +0.24; cool +0.17; a +0.15
+test-1230,1,adjacent,1,1,both wrong,0.458,0.441,no -0.48; and +0.22; true +0.19; windtalkers -0.17; there 's -0.16; filmmaker +0.16
+test-1232,0,farther,2,1,both wrong,0.594,0.555,do -0.37; best +0.36; n't -0.34; their +0.27; work +0.20; any -0.19
+test-1240,1,farther,5,1,fixed,0.473,0.568,n't -0.30; or -0.27; is a +0.18; should be -0.15; especially +0.15; those +0.12
+test-1245,0,farther,2,1,both right,0.135,0.198,n't -0.36; is n't -0.32; me -0.22; long -0.20; opera -0.17; so -0.17
+test-1248,0,no_target,,1,both right,0.360,0.327,us +0.43; n't -0.30; is n't -0.27; over -0.23; every -0.19; to -0.18
+test-1251,0,no_target,,1,both right,0.323,0.325,long -0.22; you +0.20; not -0.17; one long -0.12; movie -0.12; slog -0.10
+test-1252,0,no_target,,1,both wrong,0.567,0.560,with +0.24; actors +0.17; to -0.13; the actors +0.13; forced -0.12; actors are +0.09
+test-1257,0,farther,4,1,both right,0.189,0.214,no -0.45; or -0.37; less -0.37; might -0.18; will +0.13; that might -0.11
+test-1258,0,adjacent,1,1,both right,0.277,0.261,mess -0.51; no -0.42; or -0.34; just a -0.21; just -0.20; and +0.19
+test-1260,1,farther,4,1,both right,0.666,0.688,delivers +0.24; like -0.20; just -0.16; and +0.15; not -0.13; those +0.12
+test-1269,1,farther,6,1,fixed,0.425,0.565,best +0.34; the best +0.34; only -0.34; us +0.23; like -0.21; thing -0.19
+test-1271,1,farther,7,2,both wrong,0.443,0.477,best +0.31; the best +0.31; you +0.31; n't -0.29; treat +0.25; was -0.21
+test-1273,0,no_target,,1,both right,0.077,0.217,n't -0.75; was -0.54; was n't -0.32; i was +0.23; but +0.14; i -0.08
+test-1288,0,adjacent,1,1,both right,0.326,0.386,n't -0.31; a +0.20; is a +0.19; with +0.17; retread -0.16; which -0.15
+test-1289,1,no_target,,2,both wrong,0.367,0.301,no -0.74; or -0.30; movie with +0.20; with +0.18; as if -0.16; offers +0.16
+test-1294,0,no_target,,1,both right,0.220,0.233,not -0.54; is not -0.26; this is -0.17; this -0.14; is -0.07
+test-1299,0,farther,9,1,both right,0.397,0.411,and +0.27; unfunny -0.26; sentiment -0.13; true +0.11; along the -0.11; sentiment and -0.10
+test-1302,1,farther,4,1,both wrong,0.453,0.424,no -0.38; were -0.32; performances +0.29; delivers +0.28; cast +0.19; any -0.19
+test-1308,0,farther,14,1,both right,0.256,0.294,n't -0.45; is n't -0.40; missing -0.31; just -0.25; with +0.24; nicholas nickleby +0.14
+test-1309,1,adjacent,1,1,both right,0.619,0.615,funny +0.45; years +0.28; you +0.21; terribly -0.20; not -0.19; all -0.14
+test-1313,0,farther,2,3,both right,0.402,0.354,n't -0.55; you +0.29; bring +0.17; and +0.14; not -0.13; ca -0.11
+test-1315,0,no_target,,1,both right,0.403,0.358,just -0.24; not -0.20; may +0.15; movie -0.14; john +0.13; be a -0.13
+test-1318,0,no_target,,1,both wrong,0.514,0.520,not -0.20; a +0.14; generation -0.13; surely -0.11; era +0.10; capturing +0.10
+test-1319,0,no_target,,1,both wrong,0.623,0.581,not -0.30; film +0.27; will +0.21; film 's -0.20; hold +0.19; will not +0.11
+test-1328,0,farther,5,1,both right,0.233,0.200,'s not -0.27; not -0.25; sustain -0.24; there 's -0.21; not enough -0.18; to -0.17
+test-1330,0,farther,3,1,both right,0.020,0.063,bad -0.88; bland -0.55; so -0.25; not -0.24; film +0.22; much -0.21
+test-1335,1,farther,28,1,both wrong,0.408,0.421,only -0.28; nothing -0.26; looking -0.14; that it -0.14; so -0.13; america +0.12
+test-1336,0,farther,2,1,fixed,0.533,0.490,funny +0.68; not -0.28; really -0.23; not really -0.18; but not -0.11; but +0.11
+test-1338,0,adjacent,1,1,broken,0.479,0.502,n't -0.50; part +0.37; does n't -0.35; and +0.26; 's a +0.24; film +0.21
+test-1356,1,farther,11,3,both wrong,0.218,0.349,no -0.35; n't -0.31; while +0.23; 's much +0.18; and +0.16; so -0.15
+test-1362,0,no_target,,1,both right,0.050,0.063,bad -0.79; too -0.76; n't -0.48; does n't -0.33; former -0.17; does -0.13
+test-1369,1,no_target,,1,fixed,0.462,0.544,to -0.18; excellent +0.18; endearing +0.16; and +0.16; as -0.16; not -0.14
+test-1374,1,adjacent,1,1,fixed,0.493,0.560,n't -0.45; you +0.23; and +0.23; you wo +0.23; 's a +0.21; want to -0.19
+test-1403,0,no_target,,1,both right,0.354,0.445,n't -0.65; ai +0.15; ai n't +0.15; list +0.09; 's list +0.03; 's +0.03
+test-1408,0,farther,16,1,both right,0.261,0.399,no -0.37; and +0.34; love +0.33; boring -0.25; more -0.22; is more +0.20
+test-1421,1,farther,5,1,both right,0.704,0.613,do -0.31; you +0.29; n't -0.28; see +0.25; performances +0.24; another -0.20
+test-1422,0,farther,2,1,fixed,0.516,0.420,funny +0.34; you +0.32; worse -0.19; do -0.17; oddly +0.15; not -0.14
+test-1430,0,no_target,,1,both right,0.441,0.319,like -0.26; long -0.22; for a -0.22; may +0.13; one long -0.13; a +0.12
+test-1435,1,no_target,,1,both right,0.635,0.616,affection +0.21; those +0.18; satire -0.15; trash -0.15; recent +0.15; will +0.14
+test-1436,1,farther,3,1,both right,0.823,0.785,no -0.26; best +0.24; fascinating +0.22; to -0.20; means +0.14; is a +0.14
+test-1437,0,adjacent,1,1,both right,0.234,0.252,n't -0.48; does n't -0.33; like -0.32; any -0.26; win +0.20; originality +0.15
+test-1442,0,farther,2,2,both wrong,0.757,0.622,but the -0.26; us +0.23; and +0.17; often +0.13; amusing +0.13; takes hold +0.13
+test-1444,1,adjacent,1,1,both right,0.622,0.622,love +0.26; just -0.14; happy +0.14; you +0.14; and +0.14; dumb -0.13
+test-1445,1,adjacent,1,1,both right,0.548,0.618,you +0.30; n't -0.29; or -0.27; then -0.15; and +0.15; you wo +0.15
+test-1453,1,farther,13,1,both right,0.834,0.802,good +0.21; great +0.17; cast +0.15; and +0.14; of laughs +0.13; role +0.12
+test-1465,0,no_target,,1,both right,0.458,0.392,but the -0.37; cliches -0.27; whose +0.19; to -0.14; characters -0.14; the characters -0.13
+test-1472,0,no_target,,1,both right,0.183,0.198,too -0.53; n't -0.33; is n't -0.30; script -0.25; and +0.17; n't much -0.15
+test-1474,0,no_target,,1,both right,0.240,0.270,and +0.34; dreary -0.23; cold -0.22; the movie -0.22; drama +0.20; is a +0.20
+test-1479,0,farther,5,1,both right,0.425,0.402,no -0.45; any -0.22; children +0.17; film +0.16; entertainment +0.16; pass -0.15
+test-1481,0,farther,3,1,both right,0.366,0.312,n't -0.61; spirit +0.45; do -0.34; do n't -0.10; this -0.07; your -0.06
+test-1491,0,no_target,,1,both wrong,0.562,0.560,less -0.26; may not +0.21; but it +0.19; holds +0.13; not -0.13; soggy -0.11
+test-1492,0,adjacent,1,1,both right,0.053,0.098,n't -0.69; money -0.47; do -0.38; waste -0.35; your money -0.15; do n't -0.11
+test-1493,0,no_target,,1,both right,0.226,0.282,no -0.51; dreary -0.32; annoying -0.27; highly +0.26; appeal to +0.17; will +0.15
+test-1501,0,no_target,,1,both right,0.383,0.327,feels -0.37; the movie -0.23; like -0.22; great +0.21; long -0.19; for a -0.19
+test-1511,0,farther,7,1,both right,0.214,0.221,no -0.39; shallow -0.31; the movie -0.24; and +0.18; most of -0.13; movie -0.11
+test-1525,1,farther,2,1,both right,0.641,0.543,n't -0.42; is n't -0.37; enjoyed +0.29; still +0.26; i enjoyed +0.18; to -0.12
+test-1533,0,farther,5,1,both right,0.152,0.170,n't -0.36; does n't -0.25; to -0.21; just -0.20; that it -0.19; you +0.19
+test-1543,0,farther,6,1,both right,0.110,0.122,n't -0.43; or -0.39; does n't -0.29; any -0.24; do -0.24; much -0.17
+test-1544,0,adjacent,1,1,both right,0.417,0.474,n't -0.43; and +0.22; so -0.21; help +0.20; film +0.18; help but +0.16
+test-1547,0,no_target,,2,both wrong,0.722,0.698,you +0.36; n't -0.34; or -0.32; eyes +0.26; years +0.23; keep +0.21
+test-1568,1,no_target,,1,both wrong,0.303,0.343,only -0.32; n't -0.31; witty +0.24; title -0.21; with +0.17; and +0.16
+test-1570,0,no_target,,1,both right,0.351,0.351,just -0.24; not -0.19; to -0.13; just not -0.11; enough +0.10; ops +0.08
+test-1589,0,no_target,,1,both right,0.073,0.108,no -0.77; script -0.51; at all -0.40; virtually -0.33; all -0.23; virtually no +0.10
+test-1606,1,no_target,,1,both right,0.545,0.549,and +0.40; n't -0.39; unique +0.23; and a +0.18; get -0.15; we get -0.13
+test-1607,0,adjacent,1,1,both wrong,0.550,0.580,and +0.31; love +0.30; n't -0.30; cliches -0.17; you +0.16; so -0.14
+test-1610,0,adjacent,1,1,both wrong,0.571,0.547,sweet +0.32; and +0.19; hip -0.18; not -0.17; predictable -0.14; fans +0.13
+test-1611,1,no_target,,1,fixed,0.498,0.567,entertaining +0.38; n't -0.31; it does +0.24; does n't -0.21; what it +0.20; does -0.17
+test-1622,0,adjacent,1,1,both right,0.099,0.127,n't -0.48; just -0.27; for the -0.21; much -0.19; did n't -0.17; as -0.13
+test-1641,0,farther,19,1,both right,0.225,0.168,n't -0.22; so -0.21; is n't -0.20; problem -0.18; while +0.17; the problem -0.16
+test-1643,1,adjacent,1,2,both right,0.735,0.582,no -0.52; with +0.25; love +0.24; to -0.14; its own -0.14; pure +0.13
+test-1646,0,farther,3,1,both right,0.135,0.144,best +0.24; n't -0.23; video -0.21; gone -0.18; straight to -0.16; have -0.14
+test-1647,0,farther,4,1,both right,0.457,0.409,n't -0.33; does n't -0.22; the movie -0.22; but it +0.22; pleasure +0.16; n't really -0.15
+test-1649,1,no_target,,1,fixed,0.423,0.535,or -0.25; every -0.17; you +0.14; and +0.14; writing -0.14; so -0.13
+test-1651,0,adjacent,1,1,both right,0.227,0.285,n't -0.38; does n't -0.26; thing -0.22; and +0.20; whole -0.19; shoot -0.17
+test-1658,0,adjacent,1,1,both right,0.306,0.280,or -0.42; engaging +0.30; and +0.24; anything -0.24; predictable -0.18; predictable and -0.16
+test-1659,0,farther,2,1,both right,0.224,0.281,n't -0.25; or -0.23; plot -0.22; good +0.19; does n't -0.17; joke -0.17
+test-1670,0,farther,8,1,both right,0.323,0.349,best +0.33; the best +0.33; n't -0.31; preposterous -0.18; for a -0.17; so -0.15
+test-1680,1,adjacent,1,2,broken,0.553,0.486,not -0.30; may not +0.25; and +0.17; certainly +0.15; children +0.15; miyazaki +0.11
+test-1686,0,no_target,,1,both right,0.076,0.116,n't -0.74; do -0.41; pile -0.30; much -0.29; do n't -0.12; this -0.09
+test-1688,1,farther,2,1,both right,0.773,0.731,unique +0.20; its own -0.20; not a -0.19; with +0.19; right +0.17; pleasure +0.17
+test-1690,1,adjacent,1,1,both wrong,0.248,0.248,n't -0.39; does n't -0.27; desperately -0.19; for the -0.18; as an +0.17; does -0.11
+test-1695,0,no_target,,1,both right,0.316,0.336,no -0.40; unless -0.19; you +0.18; reason -0.17; real +0.17; see +0.16
+test-1697,0,no_target,,1,both right,0.383,0.357,n't -0.77; still +0.48; ca -0.16; ca n't -0.16; a +0.12; madonna -0.06
+test-1698,0,farther,3,2,both right,0.390,0.388,you +0.45; n't -0.29; does n't -0.20; not a -0.17; not -0.13; it does +0.11
+test-1701,0,farther,5,1,both right,0.228,0.323,only -0.34; fails -0.27; part +0.24; us +0.23; the movie -0.22; reality -0.22
+test-1707,0,no_target,,1,both right,0.270,0.406,lousy -0.42; but also +0.37; also +0.30; 's not -0.23; not -0.22; merely -0.17
+test-1708,0,no_target,,1,both right,0.220,0.250,no -0.38; thing -0.20; had -0.13; same -0.12; the same -0.11; to -0.10
+test-1711,1,farther,4,1,both right,0.813,0.815,great +0.53; always +0.44; n't -0.42; us +0.30; knows +0.17; filmmaker +0.15
+test-1712,1,farther,4,1,both right,0.730,0.689,while +0.31; ultimately -0.30; satisfying +0.30; still +0.26; is still +0.20; not -0.18
+test-1719,0,farther,20,1,both right,0.256,0.323,only -0.31; another -0.21; to -0.18; ends -0.17; french +0.16; with +0.16
+test-1724,0,no_target,,1,both right,0.168,0.244,bad -0.48; too -0.46; n't -0.29; does n't -0.20; man +0.18; intriguing +0.18
+test-1725,0,adjacent,1,1,both right,0.332,0.340,unfunny -0.39; n't -0.38; still +0.24; and +0.20; save -0.18; whose +0.15
+test-1728,0,farther,6,1,both right,0.267,0.369,bad -0.58; only -0.37; n't -0.35; ugly -0.27; good +0.27; and +0.18
+test-1729,1,no_target,,1,both wrong,0.190,0.209,n't -0.32; were -0.31; next -0.18; you +0.17; would -0.16; see +0.15
+test-1735,1,no_target,,1,both wrong,0.278,0.262,n't -0.38; was -0.28; with +0.21; was n't -0.16; wanted to +0.15; it was -0.14
+test-1739,1,adjacent,1,2,both right,0.760,0.633,no -0.32; n't -0.29; or -0.26; compelling +0.20; to -0.17; enjoy +0.16
+test-1747,0,adjacent,1,1,both right,0.299,0.343,great +0.66; idea -0.45; becomes -0.38; not -0.24; becomes a -0.19; a +0.17
+test-1769,0,no_target,,1,both right,0.311,0.381,no -0.32; over -0.22; falls -0.17; long -0.16; and +0.15; the time -0.12
+test-1776,0,farther,8,1,both right,0.154,0.213,bad -0.45; n't -0.27; instead -0.20; why -0.18; loses -0.18; man +0.17
+test-1779,1,no_target,,1,both right,0.721,0.684,adventure +0.20; animated +0.18; not -0.18; heaven +0.14; fans +0.14; will +0.13
+test-1791,0,adjacent,1,1,both wrong,0.543,0.555,no -0.42; mistake -0.29; still +0.23; you +0.19; see +0.17; still a +0.16
+test-1806,1,farther,5,1,both right,0.669,0.673,and +0.34; n't -0.33; is n't -0.29; a +0.16; and a +0.15; tears +0.12
+test-1813,0,farther,3,1,both right,0.084,0.117,any -0.44; n't -0.40; or -0.37; does n't -0.27; neither -0.27; does -0.22
+test-1817,0,no_target,,1,both right,0.252,0.243,no -0.42; problem -0.30; poor -0.27; the problem -0.26; the movie -0.25; is a +0.23
+test-1820,0,adjacent,1,1,both wrong,0.575,0.516,funny +0.56; n't -0.50; is n't -0.45; damn +0.25; real +0.23; here -0.21
